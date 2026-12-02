@@ -282,3 +282,33 @@ export async function getUpcomingSessionsByDepartments(
     .sort((a, b) => a.dateDebut.localeCompare(b.dateDebut))
     .slice(0, limit);
 }
+
+/** Une fiche Google Business telle que l'API la sert aux sites. */
+export type ApiEtablissementGoogle = {
+  id: number;
+  code: string | null;
+  nom: string;
+  /** Clés du back-office (`afgsu`, `sst`…) ; vide = toutes les formations. */
+  categories: string[];
+  adresse: string | null;
+  ville: string | null;
+  lienAvis: string;
+};
+
+/**
+ * Les fiches proposées sur la page avis (validées, avec un lien d'avis), lues
+ * dans le back-office et gardées une journée. Pas de repli : une panne lève une
+ * erreur, pour que la page garde sa dernière version plutôt qu'une liste vide.
+ */
+export async function getEtablissementsGoogle(): Promise<
+  ApiEtablissementGoogle[]
+> {
+  const json = await apiFetch<ApiResponse<ApiEtablissementGoogle[]>>(
+    "/etablissements-google",
+    { revalidate: 86400 }
+  );
+  if (!Array.isArray(json.data)) {
+    throw new Error("Alertis API: /etablissements-google sans liste");
+  }
+  return json.data;
+}

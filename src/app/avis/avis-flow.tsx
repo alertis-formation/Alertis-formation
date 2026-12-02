@@ -81,8 +81,11 @@ function writeSeen(href: string, ids: string[]) {
   }
 }
 
-function pickFromQueue(href: string): Establishment | null {
-  const pool = getEligibleEstablishments(href);
+function pickFromQueue(
+  establishments: Establishment[],
+  href: string,
+): Establishment | null {
+  const pool = getEligibleEstablishments(establishments, href);
   if (pool.length === 0) return null;
   let seen = readSeen(href);
   let available = pool.filter((e) => !seen.includes(e.id));
@@ -95,10 +98,15 @@ function pickFromQueue(href: string): Establishment | null {
   return picked;
 }
 
-export function AvisFlow() {
+export function AvisFlow({
+  establishments,
+}: {
+  /** Fiches lues dans le back-office par la page (côté serveur). */
+  establishments: Establishment[];
+}) {
   const params = useSearchParams();
   const pinned = params.get("etablissement")
-    ? getEstablishmentByCode(params.get("etablissement")!)
+    ? getEstablishmentByCode(establishments, params.get("etablissement")!)
     : undefined;
   const initialHref =
     pinned?.categories?.[0] ?? resolveCategorySlug(params.get("categorie"));
@@ -131,13 +139,13 @@ export function AvisFlow() {
       setEstablishment(null);
       return;
     }
-    setEstablishment(pickFromQueue(selectedHref));
-  }, [selectedHref, isPinned]);
+    setEstablishment(pickFromQueue(establishments, selectedHref));
+  }, [establishments, selectedHref, isPinned]);
 
   const reroll = () => {
     if (!selectedHref) return;
     setIsPinned(false);
-    setEstablishment(pickFromQueue(selectedHref));
+    setEstablishment(pickFromQueue(establishments, selectedHref));
   };
 
   const onCategoryChange = (href: string) => {
@@ -155,7 +163,7 @@ export function AvisFlow() {
 
   const selectedCategory = categories.find((c) => c.href === selectedHref);
   const eligibleCount = selectedHref
-    ? getEligibleEstablishments(selectedHref).length
+    ? getEligibleEstablishments(establishments, selectedHref).length
     : 0;
 
   return (
