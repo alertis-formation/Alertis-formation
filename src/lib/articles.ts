@@ -252,6 +252,7 @@ export const articleSlugs = [
   "insecurite-situation-travail-facteur-rps-prevention-manager",
   "issues-de-secours-degagements-libres-evacuation-incendie-prevention-employeur",
   "plan-action-pssm-cinq-etapes-premiers-secours-sante-mentale-entreprise",
+  "accouchement-inopine-travail-conduite-a-tenir-sst",
 ] as const;
 
 /**
@@ -10309,6 +10310,31 @@ export const articles: Record<string, Article> = {
       { type: "p", text: "Un secouriste en santé mentale a aussi besoin de souffler après une situation difficile. Prévoyez un temps de débriefing avec un référent, dans le respect de la confidentialité de la personne aidée." },
       { type: "p", text: "Référence officielle : Code du travail, article L.4121-1." },
       { type: "cta", text: "Pour aller plus loin sur la gestion des risques psychosociaux,", label: "découvrez notre formation PSSM", href: "/formations" },
+    ],
+  },
+  "accouchement-inopine-travail-conduite-a-tenir-sst": {
+    title: "Accouchement inopiné au travail : la conduite à tenir pour un SST",
+    excerpt: "Une salariée enceinte accouche sur son lieu de travail avant l'arrivée des secours. Alerter, installer, accompagner sans intervenir, protéger le nouveau-né : les gestes à connaître.",
+    publishedAt: "2026-12-04",
+    category: "Secourisme",
+    readingTime: 5,
+    image: "/images/articles/accouchement-inopine-travail-conduite-a-tenir-sst.jpg",
+    content: [
+      { type: "p", text: "Une salariée enceinte ressent des contractions rapprochées, une envie de pousser, ou perd les eaux alors que les secours ne sont pas encore là. La situation est rare, mais elle peut survenir dans n'importe quelle entreprise. Le secouriste n'a pas à faire naître l'enfant : il alerte, installe la mère dans de bonnes conditions, l'accompagne et protège le nouveau-né jusqu'à l'arrivée des secours." },
+      { type: "h2", text: "Alerter sans attendre" },
+      { type: "p", text: "Le premier réflexe est d'appeler le 15 (SAMU) ou le 112. Annoncez qu'une femme enceinte a des contractions rapprochées ou une envie de pousser, indiquez le terme de la grossesse si elle le connaît, l'adresse précise et l'accès au site. Restez en ligne : le médecin régulateur peut guider les gestes à faire, au téléphone, pendant que l'équipe est en route. Faites accueillir les secours à l'entrée par un collègue." },
+      { type: "h2", text: "Reconnaître les signes d'un accouchement imminent" },
+      { type: "ul", items: ["des contractions très rapprochées et douloureuses ;", "une envie irrépressible de pousser ou d'aller à la selle ;", "la perte des eaux, avec un écoulement de liquide ;", "la visibilité du sommet de la tête du bébé."] },
+      { type: "h2", text: "Installer la mère et accompagner la naissance" },
+      { type: "p", text: "Isolez la salariée des regards, dans un local calme et chauffé si possible, avec une seule personne à ses côtés pour la rassurer. Installez-la à demi assise ou allongée sur le côté, avec des coussins, des vêtements ou des couvertures sous le dos. Préparez des linges propres, une couverture et un sac pour le placenta. Parlez calmement et laissez-la choisir la position qui la soulage." },
+      { type: "p", text: "Le secouriste accompagne le mouvement naturel, sans tirer ni retenir. Il ne tire pas sur la tête du bébé, ne tire pas sur le cordon et ne coupe pas le cordon. Si le bébé naît avant l'arrivée des secours, recevez-le dans un linge propre, en le soutenant avec les mains. Si le cordon est enroulé autour du cou, desserrez-le délicatement sans forcer." },
+      { type: "h2", text: "Protéger le nouveau-né" },
+      { type: "p", text: "Séchez le bébé rapidement, couvrez-le, y compris la tête, et posez-le sur le ventre de sa mère, peau contre peau, sous une couverture. Le froid est le risque principal. Vérifiez qu'il respire et qu'il crie, et notez l'heure exacte de la naissance. S'il ne respire pas, signalez-le au médecin régulateur au téléphone et suivez ses consignes." },
+      { type: "p", text: "Le placenta peut sortir dans les minutes qui suivent. Ne tirez pas dessus : conservez-le dans un sac, sans couper le cordon, et remettez-le aux secours. Surveillez la mère, notamment l'importance du saignement, sa pâleur, ses malaises. Si le saignement est abondant, signalez-le immédiatement au 15. Mère et enfant sont transportés ensemble par les secours, même si tout semble bien se passer." },
+      { type: "h2", text: "Ce que l'employeur peut anticiper" },
+      { type: "p", text: "Selon L.4121-1, l'employeur prend les mesures nécessaires pour protéger la santé physique et mentale des travailleurs, ce qui inclut l'organisation des secours. Rappelez aux salariés la procédure d'alerte, tenez à jour les numéros affichés et formez des secouristes en nombre suffisant, comme le prévoient R.4224-15 et R.4224-16. Pour une salariée dont le terme approche, un échange avec le service de prévention et de santé au travail permet d'adapter le poste et de prévoir qui appeler. Affichez le 15, le 112 et l'adresse exacte du site près des téléphones, et gardez couvertures et linges propres dans le local de premiers secours." },
+      { type: "p", text: "Référence officielle : Code du travail, articles L.4121-1, R.4224-15 et R.4224-16." },
+      { type: "cta", text: "Pour former vos équipes aux gestes de premiers secours,", label: "découvrez notre formation SST", href: "/formations/sst" },
     ],
   },
 };
