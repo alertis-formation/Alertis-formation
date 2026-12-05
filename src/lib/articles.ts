@@ -253,6 +253,7 @@ export const articleSlugs = [
   "issues-de-secours-degagements-libres-evacuation-incendie-prevention-employeur",
   "plan-action-pssm-cinq-etapes-premiers-secours-sante-mentale-entreprise",
   "accouchement-inopine-travail-conduite-a-tenir-sst",
+  "pauses-travail-temps-de-pause-legal-micro-pauses-prevention-employeur",
 ] as const;
 
 /**
@@ -10335,6 +10336,34 @@ export const articles: Record<string, Article> = {
       { type: "p", text: "Selon L.4121-1, l'employeur prend les mesures nécessaires pour protéger la santé physique et mentale des travailleurs, ce qui inclut l'organisation des secours. Rappelez aux salariés la procédure d'alerte, tenez à jour les numéros affichés et formez des secouristes en nombre suffisant, comme le prévoient R.4224-15 et R.4224-16. Pour une salariée dont le terme approche, un échange avec le service de prévention et de santé au travail permet d'adapter le poste et de prévoir qui appeler. Affichez le 15, le 112 et l'adresse exacte du site près des téléphones, et gardez couvertures et linges propres dans le local de premiers secours." },
       { type: "p", text: "Référence officielle : Code du travail, articles L.4121-1, R.4224-15 et R.4224-16." },
       { type: "cta", text: "Pour former vos équipes aux gestes de premiers secours,", label: "découvrez notre formation SST", href: "/formations/sst" },
+    ],
+  },
+  "pauses-travail-temps-de-pause-legal-micro-pauses-prevention-employeur": {
+    title: "Pauses au travail : le temps de pause légal et les micro-pauses de prévention",
+    excerpt: "Vingt minutes consécutives dès six heures de travail : c'est le minimum légal. Ce que dit le Code du travail, ce qui change avec le travail sur écran et comment organiser les pauses utilement.",
+    publishedAt: "2026-12-05",
+    category: "Prévention",
+    readingTime: 5,
+    image: "/images/articles/pauses-travail-temps-de-pause-legal-micro-pauses-prevention-employeur.jpg",
+    content: [
+      { type: "p", text: "Un salarié qui enchaîne les tâches sans s'arrêter perd en vigilance, en précision et en santé. Les pauses ne sont pas un avantage accordé au bon vouloir de l'employeur : le Code du travail en fixe un minimum, et la prévention des risques en demande davantage dans certaines situations. Voici les règles à connaître et la façon de les organiser sur le terrain." },
+      { type: "h2", text: "Le minimum légal : vingt minutes dès six heures" },
+      { type: "p", text: "Selon L.3121-16, dès que le temps de travail quotidien atteint six heures, le salarié bénéficie d'un temps de pause d'au moins vingt minutes consécutives. Cette durée est un plancher. Une convention ou un accord collectif peut prévoir mieux, et l'employeur ne peut pas la fractionner en deux pauses de dix minutes pour s'en acquitter." },
+      { type: "p", text: "Les vingt minutes s'apprécient sur la journée de travail et non sur la semaine. Un salarié qui travaille six heures d'affilée sans pause est donc en infraction, même si ses autres journées sont plus courtes." },
+      { type: "h2", text: "Pause et temps de travail effectif" },
+      { type: "p", text: "La pause est-elle rémunérée ? Cela dépend de la situation réelle du salarié. Selon L.3121-2, les temps de pause et de restauration sont considérés comme du travail effectif lorsque les critères de L.3121-1 sont réunis : le salarié est à la disposition de l'employeur, se conforme à ses directives et ne peut pas vaquer librement à ses occupations." },
+      { type: "p", text: "Un opérateur qui doit rester près de sa machine ou répondre au téléphone pendant sa pause ne bénéficie pas d'un vrai temps de repos. À l'inverse, une pause pendant laquelle le salarié quitte son poste et fait ce qu'il veut n'est pas du travail effectif, sauf disposition plus favorable de l'entreprise ou de la convention collective." },
+      { type: "h2", text: "Le travail sur écran impose des interruptions régulières" },
+      { type: "p", text: "L'article R.4542-4 impose à l'employeur d'organiser l'activité sur écran de manière que le temps de travail quotidien soit périodiquement interrompu par des pauses ou par des changements d'activité. Le texte ne fixe pas de durée ni de fréquence : c'est à l'entreprise de les définir à partir de l'évaluation des risques, en tenant compte de la fatigue visuelle et des postures prolongées." },
+      { type: "h2", text: "Au-delà du minimum : les micro-pauses" },
+      { type: "p", text: "Les vingt minutes légales ne suffisent pas pour un poste qui sollicite toujours les mêmes muscles ou la même attention. Des arrêts courts et fréquents, de quelques minutes, permettent de relâcher les articulations, de changer de posture et de reposer le regard. Ils s'intègrent au DUERP (Document Unique d'Évaluation des Risques) comme mesure organisationnelle de prévention des TMS et de la fatigue." },
+      { type: "ul", items: ["alterner les tâches pour solliciter d'autres groupes musculaires ;", "se lever, marcher quelques pas, étirer le dos et les épaules ;", "détourner le regard de l'écran vers un point éloigné ;", "boire de l'eau, surtout en cas de chaleur ou de travail physique."] },
+      { type: "h2", text: "Organiser les pauses concrètement" },
+      { type: "p", text: "Une pause qui n'existe que sur le papier ne protège personne. Prévoyez un lieu où le salarié peut s'asseoir, s'abriter et se restaurer, comme l'exigent les règles sur les locaux de restauration. Évitez les pauses dictées par la seule cadence des machines, qui laissent peu de marge à ceux qui ont besoin d'un arrêt à un autre moment." },
+      { type: "p", text: "Associez les équipes à la fixation des horaires. Sur un poste où le travail ne peut pas s'interrompre, organisez un relais pour que chacun puisse quitter son poste sans mettre l'activité ou la sécurité en danger. Rappelez enfin aux encadrants qu'ils doivent respecter les pauses de leur équipe et non les repousser en cas de pic d'activité." },
+      { type: "p", text: "Selon L.4121-1, l'employeur prend les mesures nécessaires pour protéger la santé physique et mentale des travailleurs. Des pauses réelles et adaptées au poste en font partie." },
+      { type: "p", text: "Référence officielle : Code du travail, articles L.3121-1, L.3121-2, L.3121-16, R.4542-4 et L.4121-1." },
+      { type: "cta", text: "Pour sensibiliser vos équipes à la prévention des TMS,", label: "prenez contact via notre page dédiée", href: "/contact" },
     ],
   },
 };
