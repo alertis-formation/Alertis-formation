@@ -254,6 +254,7 @@ export const articleSlugs = [
   "plan-action-pssm-cinq-etapes-premiers-secours-sante-mentale-entreprise",
   "accouchement-inopine-travail-conduite-a-tenir-sst",
   "pauses-travail-temps-de-pause-legal-micro-pauses-prevention-employeur",
+  "accueil-visiteurs-prestataires-consignes-securite-entreprise-employeur",
 ] as const;
 
 /**
@@ -10364,6 +10365,34 @@ export const articles: Record<string, Article> = {
       { type: "p", text: "Selon L.4121-1, l'employeur prend les mesures nécessaires pour protéger la santé physique et mentale des travailleurs. Des pauses réelles et adaptées au poste en font partie." },
       { type: "p", text: "Référence officielle : Code du travail, articles L.3121-1, L.3121-2, L.3121-16, R.4542-4 et L.4121-1." },
       { type: "cta", text: "Pour sensibiliser vos équipes à la prévention des TMS,", label: "prenez contact via notre page dédiée", href: "/contact" },
+    ],
+  },
+  "accueil-visiteurs-prestataires-consignes-securite-entreprise-employeur": {
+    title: "Accueil des visiteurs et prestataires : les consignes de sécurité à transmettre",
+    excerpt: "Un visiteur ou un prestataire ne connaît pas vos locaux ni vos risques. Ce qu'il faut lui dire à l'arrivée, qui s'en charge et comment tracer l'accueil, de façon simple et utile.",
+    publishedAt: "2026-12-06",
+    category: "Prévention",
+    readingTime: 5,
+    image: "/images/articles/accueil-visiteurs-prestataires-consignes-securite-entreprise-employeur.jpg",
+    content: [
+      { type: "p", text: "Un livreur, un client, un technicien de maintenance ou un candidat en entretien franchit l'accueil sans connaître l'emplacement des issues de secours, les zones de circulation d'engins ou les consignes en cas d'alarme. Pourtant, en cas d'incident, c'est l'entreprise d'accueil qui doit pouvoir le mettre en sécurité. Quelques minutes d'information à l'arrivée réduisent nettement ce risque." },
+      { type: "h2", text: "Pourquoi l'accueil des tiers relève de l'employeur" },
+      { type: "p", text: "Selon L.4121-1, l'employeur prend les mesures nécessaires pour assurer la sécurité et protéger la santé physique et mentale des travailleurs, notamment par des actions de prévention et d'information. L'article L.4121-2 en fixe les principes généraux. Un visiteur n'est pas un salarié, mais il circule dans vos locaux et peut être exposé aux mêmes dangers, ou en créer pour vos équipes." },
+      { type: "p", text: "Pour les entreprises extérieures qui interviennent sur site (maintenance, nettoyage, travaux), des règles spécifiques s'ajoutent, en particulier le plan de prévention. Cet article concerne l'accueil courant : visiteurs, clients, fournisseurs, intérimaires en première visite." },
+      { type: "h2", text: "Les consignes à transmettre dès l'arrivée" },
+      { type: "p", text: "L'information doit tenir en deux ou trois minutes. Au-delà, elle n'est plus écoutée. Concentrez-vous sur ce qui protège réellement la personne dans les premières minutes de sa présence." },
+      { type: "ul", items: ["le signal d'alarme incendie et la conduite à tenir quand il retentit ;", "le chemin d'évacuation le plus proche et le point de rassemblement ;", "les zones interdites ou à accès restreint (atelier, entrepôt, local technique) ;", "les règles de circulation à pied et la présence d'engins ou de véhicules ;", "les équipements de protection obligatoires dans les zones concernées ;", "le nom de l'accompagnateur, qui reste joignable pendant toute la visite."] },
+      { type: "h2", text: "Désigner un accompagnateur" },
+      { type: "p", text: "Un visiteur ne doit pas circuler seul dans les zones à risque. Désignez un accompagnateur, salarié de l'entreprise, qui prend en charge la personne de l'accueil jusqu'à sa sortie. C'est lui qui applique les consignes, fournit les équipements nécessaires et prévient l'accueil en cas de départ anticipé." },
+      { type: "p", text: "En cas d'évacuation, l'accompagnateur conduit le visiteur au point de rassemblement et le signale au guide-file ou au serre-file. Sans cette règle, personne ne sait si le visiteur est sorti ou resté dans le bâtiment." },
+      { type: "h2", text: "Tenir un registre des présences" },
+      { type: "p", text: "Un registre papier ou un badge numérique, tenu à l'accueil, indique à tout moment qui se trouve sur le site. Il doit être facile à emporter ou à consulter depuis l'extérieur, car il sert au décompte lors d'une évacuation. Notez le nom, la société, l'heure d'arrivée et de départ, et la personne visitée." },
+      { type: "p", text: "Le registre contient des données personnelles. Limitez-le aux informations utiles à la sécurité, ne le laissez pas en libre consultation et fixez une durée de conservation courte." },
+      { type: "h2", text: "Adapter l'accueil au risque du site" },
+      { type: "p", text: "Un bureau d'études et une plateforme logistique n'ont pas les mêmes exigences. Sur un site avec manutention, ajoutez le port d'un gilet haute visibilité et de chaussures de sécurité. Dans une cuisine, rappelez les règles d'hygiène. Dans une zone à risque particulier, comme un local électrique, l'accès reste réservé au personnel habilité et le visiteur n'y entre pas." },
+      { type: "p", text: "Pensez aussi aux personnes en situation de handicap ou ne maîtrisant pas le français : un support visuel avec pictogrammes, affiché à l'accueil, aide à faire passer les consignes de base. Mettez à jour ces supports à chaque modification du plan d'évacuation ou des zones de circulation." },
+      { type: "p", text: "Référence officielle : Code du travail, articles L.4121-1 et L.4121-2." },
+      { type: "cta", text: "Pour former vos équipes à l'accueil et à l'évacuation en sécurité,", label: "prenez contact via notre page dédiée", href: "/contact" },
     ],
   },
 };
