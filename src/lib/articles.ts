@@ -255,6 +255,7 @@ export const articleSlugs = [
   "accouchement-inopine-travail-conduite-a-tenir-sst",
   "pauses-travail-temps-de-pause-legal-micro-pauses-prevention-employeur",
   "accueil-visiteurs-prestataires-consignes-securite-entreprise-employeur",
+  "victime-suspendue-harnais-chute-hauteur-secours-conduite-a-tenir-sst",
 ] as const;
 
 /**
@@ -10393,6 +10394,35 @@ export const articles: Record<string, Article> = {
       { type: "p", text: "Pensez aussi aux personnes en situation de handicap ou ne maîtrisant pas le français : un support visuel avec pictogrammes, affiché à l'accueil, aide à faire passer les consignes de base. Mettez à jour ces supports à chaque modification du plan d'évacuation ou des zones de circulation." },
       { type: "p", text: "Référence officielle : Code du travail, articles L.4121-1 et L.4121-2." },
       { type: "cta", text: "Pour former vos équipes à l'accueil et à l'évacuation en sécurité,", label: "prenez contact via notre page dédiée", href: "/contact" },
+    ],
+  },
+  "victime-suspendue-harnais-chute-hauteur-secours-conduite-a-tenir-sst": {
+    title: "Victime suspendue dans un harnais après une chute : la conduite à tenir",
+    excerpt: "Après une chute retenue par un harnais, la victime reste suspendue et son état peut s'aggraver vite. Alerter, décrocher sans se mettre en danger, surveiller : les réflexes à connaître.",
+    publishedAt: "2026-12-07",
+    category: "Secourisme",
+    readingTime: 5,
+    image: "/images/articles/victime-suspendue-harnais-chute-hauteur-secours-conduite-a-tenir-sst.jpg",
+    content: [
+      { type: "p", text: "Un salarié chute d'une toiture, d'un pylône ou d'une nacelle et son harnais antichute le retient. Il est sauvé de l'impact, mais il reste suspendu, parfois inconscient. Cette position n'est pas sans danger : le harnais comprime les cuisses, la circulation du sang se ralentit et l'état de la victime peut se dégrader en quelques minutes. Le temps joue contre elle." },
+      { type: "h2", text: "Pourquoi la suspension inerte est dangereuse" },
+      { type: "p", text: "Immobile dans ses sangles, la victime ne sollicite plus les muscles de ses jambes, qui aident le sang à remonter vers le cœur. Le sang s'accumule dans les membres inférieurs et le cerveau est moins bien irrigué. La personne peut perdre connaissance ou présenter une détresse respiratoire. On parle de traumatisme de suspension. Plus la suspension dure, plus le risque augmente." },
+      { type: "p", text: "Une victime consciente peut aussi souffrir de douleurs aux jambes, d'engourdissements, d'étourdissements ou de nausées. Ces signes sont à signaler dès l'alerte, car ils indiquent que la situation s'aggrave." },
+      { type: "h2", text: "Alerter immédiatement" },
+      { type: "p", text: "Appelez le 15 ou le 112 sans attendre. Précisez qu'une personne est suspendue dans un harnais après une chute de hauteur, indiquez l'adresse exacte, l'accès au site et la hauteur approximative. Dites si la victime est consciente, si elle parle, si elle bouge. Si les secours disposent d'une équipe spécialisée, c'est à ce moment que le médecin régulateur la déclenche." },
+      { type: "p", text: "Demandez à un collègue d'aller accueillir les secours et de les guider jusqu'au lieu de l'accident. Gardez un contact visuel et vocal avec la victime pour la rassurer et surveiller son état." },
+      { type: "h2", text: "Secourir sans créer un second accident" },
+      { type: "p", text: "Le sauveteur ne doit jamais s'exposer lui-même à une chute. Avant toute action, il évalue le danger : stabilité du point d'ancrage, état de la structure, accès sécurisé. Il ne monte pas sans équipement adapté et sans y être formé. Un second accident rendrait la situation bien pire." },
+      { type: "p", text: "Si le plan de sauvetage de l'entreprise le prévoit, mettez-le en œuvre avec le matériel et les personnes formées à cet usage. L'objectif est de faire descendre ou de ramener la victime au sol, ou sur une plateforme stable, le plus vite possible. Si aucun moyen de sauvetage sûr n'est disponible, ne tentez rien d'improvisé : alertez, rassurez, et laissez les secours spécialisés intervenir." },
+      { type: "ul", items: ["demander à la victime de bouger les jambes et de pousser sur ses appuis, si elle le peut ;", "lui parler régulièrement pour vérifier son état de conscience ;", "ne jamais la laisser seule sans surveillance ;", "noter l'heure de la chute et la durée de la suspension pour la transmettre aux secours."] },
+      { type: "h2", text: "Après le décrochage" },
+      { type: "p", text: "Une fois la victime au sol, appliquez la conduite habituelle du sauveteur secouriste du travail : examen de la victime, recherche d'un saignement, de la conscience et de la respiration. Si elle ne répond pas et ne respire pas, commencez la réanimation cardio-pulmonaire et utilisez un défibrillateur. Pour la position à adopter, suivez les indications du médecin régulateur au téléphone." },
+      { type: "p", text: "Même si la victime se sent bien, elle doit être examinée par un médecin. Les effets d'une suspension prolongée peuvent apparaître après coup, et une chute de hauteur peut causer des lésions invisibles." },
+      { type: "h2", text: "Ce que l'employeur doit prévoir avant le travail en hauteur" },
+      { type: "p", text: "Selon L.4121-1, l'employeur prend les mesures nécessaires pour protéger la santé physique et mentale des travailleurs. Pour le travail en hauteur, cela passe d'abord par des protections collectives, conformément aux principes généraux de prévention de L.4121-2. Quand un harnais reste indispensable, la question du sauvetage doit être traitée avant le début du chantier, et non après la chute." },
+      { type: "p", text: "Prévoyez dans la préparation du travail le moyen de secours (matériel de descente, personnes formées), le temps d'intervention acceptable et la façon d'alerter. Ne laissez jamais un salarié travailler seul avec un harnais, sans personne capable de donner l'alerte. Faites des exercices de sauvetage réguliers et formez des secouristes en nombre suffisant dans les équipes qui interviennent en hauteur." },
+      { type: "p", text: "Référence officielle : Code du travail, articles L.4121-1 et L.4121-2." },
+      { type: "cta", text: "Pour former vos équipes aux gestes de premiers secours,", label: "découvrez notre formation SST", href: "/formations/sst" },
     ],
   },
 };
