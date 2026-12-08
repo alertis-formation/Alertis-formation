@@ -256,6 +256,7 @@ export const articleSlugs = [
   "pauses-travail-temps-de-pause-legal-micro-pauses-prevention-employeur",
   "accueil-visiteurs-prestataires-consignes-securite-entreprise-employeur",
   "victime-suspendue-harnais-chute-hauteur-secours-conduite-a-tenir-sst",
+  "personne-bloquee-ascenseur-travail-conduite-a-tenir-employeur",
 ] as const;
 
 /**
@@ -10422,6 +10423,37 @@ export const articles: Record<string, Article> = {
       { type: "p", text: "Selon L.4121-1, l'employeur prend les mesures nécessaires pour protéger la santé physique et mentale des travailleurs. Pour le travail en hauteur, cela passe d'abord par des protections collectives, conformément aux principes généraux de prévention de L.4121-2. Quand un harnais reste indispensable, la question du sauvetage doit être traitée avant le début du chantier, et non après la chute." },
       { type: "p", text: "Prévoyez dans la préparation du travail le moyen de secours (matériel de descente, personnes formées), le temps d'intervention acceptable et la façon d'alerter. Ne laissez jamais un salarié travailler seul avec un harnais, sans personne capable de donner l'alerte. Faites des exercices de sauvetage réguliers et formez des secouristes en nombre suffisant dans les équipes qui interviennent en hauteur." },
       { type: "p", text: "Référence officielle : Code du travail, articles L.4121-1 et L.4121-2." },
+      { type: "cta", text: "Pour former vos équipes aux gestes de premiers secours,", label: "découvrez notre formation SST", href: "/formations/sst" },
+    ],
+  },
+  "personne-bloquee-ascenseur-travail-conduite-a-tenir-employeur": {
+    title:
+      "Personne bloquée dans un ascenseur au travail : la conduite à tenir",
+    excerpt:
+      "Un collègue ou un visiteur reste coincé en cabine. Les bons réflexes pour la personne bloquée, pour ceux qui l'entendent et pour l'employeur qui doit organiser l'alerte à l'avance.",
+    publishedAt: "2026-12-08",
+    category: "Prévention",
+    readingTime: 5,
+    image: "/images/articles/personne-bloquee-ascenseur-travail-conduite-a-tenir-employeur.jpg",
+    content: [
+      { type: "p", text: "Une panne de courant, une porte qui ne s'ouvre plus, une cabine arrêtée entre deux étages : l'immobilisation dans un ascenseur est rarement dangereuse en elle-même, mais elle est angoissante. Sans consigne claire, la personne bloquée tente parfois de forcer les portes, et c'est là que le risque apparaît. Mieux vaut que chacun sache quoi faire, et que l'entreprise ait prévu qui alerte qui." },
+      { type: "h2", text: "Le réflexe de la personne bloquée" },
+      { type: "p", text: "Restez dans la cabine et gardez votre calme. Appuyez sur le bouton d'alarme ou d'appel : il est relié à un centre d'appel du mainteneur ou à un poste de sécurité, selon l'installation. Parlez distinctement et indiquez l'adresse du bâtiment, le nom ou le numéro de l'ascenseur et le nombre de personnes présentes." },
+      { type: "p", text: "Si la liaison ne fonctionne pas, utilisez votre téléphone portable pour joindre un collègue, l'accueil ou le service de sécurité. Un ascenseur n'est pas hermétique : l'air se renouvelle, et il n'y a pas de risque d'asphyxie. Dites-le aux personnes inquiètes, cela aide à les apaiser." },
+      { type: "h2", text: "Ce qu'il ne faut jamais faire" },
+      { type: "p", text: "Ne forcez pas les portes, ne tentez pas de sortir par une trappe de secours et ne vous engagez pas dans l'espace entre la cabine et le palier. Une cabine arrêtée peut repartir brusquement, et l'écart entre la porte et le mur du puits expose à l'écrasement ou à la chute. Seul un dépanneur habilité ou les sapeurs-pompiers interviennent pour libérer les occupants." },
+      { type: "h2", text: "Le réflexe de celui qui entend ou voit l'alerte" },
+      { type: "p", text: "Un collègue qui constate une cabine bloquée doit rester en contact avec les occupants, par la voix ou par téléphone. Il vérifie que l'alerte a bien été transmise au mainteneur et prévient la personne désignée dans l'entreprise. Il ne tente aucune manœuvre sur la porte palière ni sur la serrure de déverrouillage." },
+      { type: "ul", items: ["rassurer les occupants et leur répéter que les secours sont prévenus ;", "relever l'étage approximatif, le nombre de personnes et leur état ;", "appeler le mainteneur si l'alarme ne lui est pas parvenue ;", "attendre les intervenants au pied de l'ascenseur pour les guider."] },
+      { type: "h2", text: "Quand appeler les secours" },
+      { type: "p", text: "Composez le 18 ou le 112 si l'un des occupants se sent mal, présente une douleur à la poitrine, une difficulté à respirer, une perte de connaissance, ou s'il s'agit d'une femme enceinte, d'une personne âgée ou fragile. Faites-le aussi en cas de fumée, d'odeur de brûlé ou d'incendie dans le bâtiment. Précisez que des personnes sont bloquées dans une cabine." },
+      { type: "p", text: "En cas de malaise, un sauveteur secouriste du travail peut guider la victime par téléphone : la mettre assise, la faire respirer calmement, surveiller son état de conscience jusqu'à l'arrivée des pompiers." },
+      { type: "h2", text: "Anticiper côté employeur" },
+      { type: "p", text: "Selon L.4121-1, l'employeur prend les mesures nécessaires pour protéger la santé physique et mentale des travailleurs. Pour les ascenseurs, cela suppose une alerte qui fonctionne réellement et une procédure connue de ceux qui réceptionnent l'appel. Testez régulièrement la liaison d'alarme et vérifiez qu'elle aboutit à une personne joignable en permanence sur les horaires d'ouverture." },
+      { type: "p", text: "Affichez dans la cabine et à l'accueil les coordonnées du mainteneur et la consigne en quelques lignes. Désignez un référent par site et, en cas de panne, informez les salariés des ascenseurs hors service pour éviter qu'ils ne s'y engagent." },
+      { type: "h2", text: "Après l'incident" },
+      { type: "p", text: "Une fois libérées, les personnes bloquées peuvent rester tendues ou fatiguées. Proposez-leur de s'asseoir, de boire de l'eau et de reprendre leur activité sans précipitation. Pour une personne anxieuse ou restée longtemps en cabine, un temps d'écoute évite que l'épisode ne laisse une appréhension durable. Enregistrez l'événement et demandez au mainteneur la cause de la panne." },
+      { type: "p", text: "Référence officielle : Code du travail, article L.4121-1." },
       { type: "cta", text: "Pour former vos équipes aux gestes de premiers secours,", label: "découvrez notre formation SST", href: "/formations/sst" },
     ],
   },
