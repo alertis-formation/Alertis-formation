@@ -261,6 +261,7 @@ export const articleSlugs = [
   "victime-coincee-ecrasee-machine-charge-travail-conduite-a-tenir-sst",
   "accueillir-secours-entreprise-guider-ambulance-pompiers-jusqu-a-la-victime",
   "melange-produits-entretien-gaz-toxique-travail-prevention-conduite-a-tenir",
+  "decorations-fin-annee-bureau-sapin-guirlandes-prevention-incendie-locaux",
 ] as const;
 
 /**
@@ -10569,6 +10570,33 @@ export const articles: Record<string, Article> = {
       { type: "p", text: "Selon L.4121-1, l\'employeur prend les mesures nécessaires pour assurer la sécurité et protéger la santé des travailleurs. L\'article L.4121-2 prévoit d\'éviter les risques et de remplacer ce qui est dangereux par ce qui l\'est moins. Un incident, même sans blessure, mérite d\'être consigné et discuté en équipe : il indique où la consigne est floue ou où le stockage prête à confusion." },
       { type: "p", text: "Référence officielle : Code du travail, articles L.4121-1 et L.4121-2." },
       { type: "cta", text: "Pour former vos équipes aux gestes de premiers secours,", label: "découvrez notre formation SST", href: "/formations/sst" },
+    ],
+  },
+  "decorations-fin-annee-bureau-sapin-guirlandes-prevention-incendie-locaux": {
+    title: "Décorations de fin d\'année au bureau : sapin, guirlandes et risque incendie",
+    excerpt: "Sapin, guirlandes lumineuses, rallonges et bougies : les décorations de fin d\'année ajoutent de la charge combustible et des sources d\'ignition. Voici les règles simples à poser.",
+    publishedAt: "2026-12-15",
+    category: "Sécurité incendie",
+    readingTime: 5,
+    image: "/images/articles/decorations-fin-annee-bureau-sapin-guirlandes-prevention-incendie-locaux.jpg",
+    content: [
+      { type: "p", text: "Chaque décembre, les locaux se parent de sapins, de guirlandes et de décorations en papier. Ces éléments sont anodins pris isolément, mais ils augmentent la quantité de matières combustibles et multiplient les branchements électriques. Quelques règles posées avant l\'installation suffisent à garder la décoration sans fragiliser la sécurité du site." },
+      { type: "h2", text: "Ce que la décoration change dans le risque incendie" },
+      { type: "p", text: "Un feu a besoin d\'un combustible, d\'un comburant et d\'une source d\'énergie. Les décorations apportent les deux premiers éléments : papier, tissu, plastique et résineux desséchés brûlent vite. Les guirlandes, prises multiples et bougies apportent la source d\'ignition. La combinaison est plus risquée dans une pièce fermée, un couloir ou un hall d\'accueil." },
+      { type: "h2", text: "Le sapin naturel et les décorations" },
+      { type: "p", text: "Un sapin coupé se dessèche en quelques jours et devient très inflammable. Placez-le loin de toute source de chaleur, dans un support rempli d\'eau que l\'on contrôle régulièrement, et retirez-le dès qu\'il perd ses aiguilles. Un sapin artificiel doit aussi être ignifugé : vérifiez l\'étiquette ou la notice du fabricant avant l\'achat." },
+      { type: "p", text: "Pour les autres décorations, privilégiez des matériaux dont la tenue au feu est indiquée. Évitez le papier et les voilages à proximité des luminaires, des radiateurs et des détecteurs." },
+      { type: "h2", text: "Guirlandes, rallonges et branchements" },
+      { type: "p", text: "Les guirlandes lumineuses restent sous tension toute la journée si on les oublie. Utilisez des modèles conformes, en bon état, sans fil dénudé ni prise chauffante, et débranchez-les en fin de journée. Les LED chauffent moins que les anciennes ampoules à incandescence." },
+      { type: "ul", items: ["ne pas brancher plusieurs multiprises en cascade ;", "ne pas dépasser la puissance indiquée sur la rallonge ;", "dérouler complètement une rallonge enroulée avant de l\'utiliser ;", "ne pas faire passer un câble sous un tapis ou dans une zone de passage ;", "faire contrôler tout matériel qui chauffe, sent le brûlé ou disjoncte."] },
+      { type: "h2", text: "Dégagements, issues et matériel de sécurité" },
+      { type: "p", text: "Un sapin posé dans un couloir ou près d\'une porte réduit la largeur de passage et ralentit l\'évacuation. Gardez les circulations, les issues de secours et les escaliers entièrement libres. Aucune décoration ne doit être accrochée aux blocs de secours, aux panneaux de sortie, aux extincteurs, aux déclencheurs manuels ou aux détecteurs." },
+      { type: "p", text: "Les bougies et les décorations à flamme sont à bannir dans les locaux de travail. Le même principe vaut pour les appareils de chauffage d\'appoint posés près des ornements." },
+      { type: "h2", text: "Fêtes, pots et fin de journée" },
+      { type: "p", text: "Les repas et pots de fin d\'année se tiennent souvent en dehors des horaires habituels, avec moins de monde pour réagir. Identifiez les sorties avant l\'événement, désignez un responsable de l\'ouverture et de la fermeture des locaux, et vérifiez que personne ne bloque les portes. À la fin, un tour de site permet de débrancher les appareils, de vider les poubelles et de contrôler qu\'aucun mégot ou résidu chaud n\'est resté." },
+      { type: "p", text: "Selon L.4121-1, l\'employeur prend les mesures nécessaires pour assurer la sécurité et protéger la santé des travailleurs. L.4121-2 prévoit d\'éviter les risques et d\'en combattre à la source. Une décoration validée par le responsable sécurité, après un contrôle rapide des branchements et des dégagements, répond à cette logique sans gâcher l\'ambiance." },
+      { type: "p", text: "Référence officielle : Code du travail, articles L.4121-1 et L.4121-2." },
+      { type: "cta", text: "Pour former vos équipes à la prévention et à la réaction face à un départ de feu,", label: "découvrez notre formation incendie", href: "/formations/incendie" },
     ],
   },
 };
