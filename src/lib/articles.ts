@@ -262,6 +262,7 @@ export const articleSlugs = [
   "accueillir-secours-entreprise-guider-ambulance-pompiers-jusqu-a-la-victime",
   "melange-produits-entretien-gaz-toxique-travail-prevention-conduite-a-tenir",
   "decorations-fin-annee-bureau-sapin-guirlandes-prevention-incendie-locaux",
+  "plats-temoins-restauration-collective-prelevement-conservation-obligations-haccp",
 ] as const;
 
 /**
@@ -10597,6 +10598,33 @@ export const articles: Record<string, Article> = {
       { type: "p", text: "Selon L.4121-1, l\'employeur prend les mesures nécessaires pour assurer la sécurité et protéger la santé des travailleurs. L.4121-2 prévoit d\'éviter les risques et d\'en combattre à la source. Une décoration validée par le responsable sécurité, après un contrôle rapide des branchements et des dégagements, répond à cette logique sans gâcher l\'ambiance." },
       { type: "p", text: "Référence officielle : Code du travail, articles L.4121-1 et L.4121-2." },
       { type: "cta", text: "Pour former vos équipes à la prévention et à la réaction face à un départ de feu,", label: "découvrez notre formation incendie", href: "/formations/incendie" },
+    ],
+  },
+  "plats-temoins-restauration-collective-prelevement-conservation-obligations-haccp": {
+    title: "Plats témoins en restauration collective : prélèvement, conservation et obligations",
+    excerpt: "Le plat témoin permet de retrouver l\'origine d\'une toxi-infection alimentaire. Voici comment le prélever, le conserver et le tracer pour qu\'il soit utile en cas de contrôle.",
+    publishedAt: "2026-12-16",
+    category: "Hygiène alimentaire",
+    readingTime: 5,
+    image: "/images/articles/plats-temoins-restauration-collective-prelevement-conservation-obligations-haccp.jpg",
+    content: [
+      { type: "p", text: "Après une toxi-infection alimentaire collective, la première question des services de contrôle est simple : reste-t-il un échantillon des repas servis ? Le plat témoin répond à cette question. Bien prélevé et bien conservé, il permet d\'identifier l\'aliment en cause. Mal géré, il ne sert à rien le jour où l\'on en a besoin." },
+      { type: "h2", text: "À quoi sert un plat témoin" },
+      { type: "p", text: "Un plat témoin est un échantillon représentatif de chaque plat servi, prélevé puis conservé après le service. En cas de malaises parmi les convives, il peut être analysé pour retrouver l\'origine de la contamination. Il protège aussi l\'exploitant : un prélèvement correct montre que la démarche de maîtrise sanitaire est réellement appliquée." },
+      { type: "p", text: "L\'obligation vise la restauration collective à caractère social, comme les cantines, les restaurants d\'entreprise ou d\'établissements de santé. Elle est précisée par l\'arrêté du 21 décembre 2009. Si votre activité relève d\'un autre type de restauration, vérifiez auprès de votre direction départementale de la protection des populations si cette règle s\'applique." },
+      { type: "h2", text: "Prélever dans les règles" },
+      { type: "p", text: "Le prélèvement se fait au moment du service, avec du matériel propre : couverts désinfectés, gants à usage unique, contenants fermés. Chaque préparation est prélevée séparément, sans mélange entre plats. Le prélèvement porte sur ce qui a réellement été présenté aux convives, y compris les sauces, les entrées froides et les desserts." },
+      { type: "ul", items: ["un contenant propre, fermé et identifié pour chaque préparation ;", "la date et le repas concernés écrits sur l\'étiquette ;", "une quantité suffisante pour permettre une analyse ;", "des gants et des ustensiles changés entre deux plats ;", "aucun prélèvement fait dans un reste de plat déjà manipulé."] },
+      { type: "h2", text: "Conserver à bonne température et assez longtemps" },
+      { type: "p", text: "Les plats témoins sont conservés au froid positif, à une température comprise entre 0 et 3 °C, dans un réfrigérateur ou une enceinte réservée à cet usage. Ils restent disponibles pendant au moins cinq jours après la dernière présentation au consommateur, durée fixée par l\'arrêté du 21 décembre 2009." },
+      { type: "p", text: "Isolez-les des denrées destinées à la consommation, pour éviter toute contamination croisée et tout risque d\'utilisation par erreur. Un thermomètre dans l\'enceinte et un relevé quotidien de la température prouvent que la chaîne du froid a été respectée." },
+      { type: "h2", text: "Organiser la tâche dans l\'équipe" },
+      { type: "p", text: "Le prélèvement doit être inscrit dans le plan de maîtrise sanitaire, avec une personne désignée et une personne de remplacement. Sans consigne claire, le plat témoin est oublié les jours de forte affluence, c\'est-à-dire quand le risque est le plus élevé." },
+      { type: "h3", text: "Ce que doit contenir la procédure" },
+      { type: "p", text: "Elle précise qui prélève, à quel moment, avec quel matériel, dans quels contenants, et où les échantillons sont rangés. Elle prévoit aussi la tenue d\'un registre : date, repas, plats prélevés, température de stockage, date d\'élimination. Ce registre se contrôle facilement en cas de visite." },
+      { type: "p", text: "Après le délai de conservation, les échantillons sont éliminés selon la procédure prévue. En cas de suspicion de toxi-infection, ils sont mis de côté, étiquetés et tenus à disposition des autorités sanitaires, sans être jetés ni manipulés." },
+      { type: "p", text: "Référence officielle : arrêté du 21 décembre 2009 relatif aux règles sanitaires applicables aux activités de commerce de détail, d\'entreposage et de transport de produits et denrées alimentaires." },
+      { type: "cta", text: "Pour former vos équipes à l\'hygiène et à la méthode HACCP,", label: "prenez contact via notre page dédiée", href: "/contact" },
     ],
   },
 };
