@@ -2,14 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   HeartPulse,
-  BookOpen,
-  FileText,
-  ClipboardCheck,
-  GraduationCap,
-  Award,
-  Layout,
-  Video,
-  Image as ImageIcon,
   ListChecks,
   Gamepad2,
   Volume2,
@@ -32,7 +24,7 @@ import {
 export const metadata = {
   title: "Ressources SST — Sauveteur Secouriste du Travail",
   description:
-    "Bibliothèque de ressources pédagogiques pour la formation SST : référentiels INRS, manuels formateurs, aide-mémoires, grilles de certification, plans d'action prévention et outils d'animation.",
+    "Bibliothèque de ressources pédagogiques pour la formation SST : déroulé pédagogique, outils d'animation et documents administratifs, sur demande pour les formateurs missionnés par Alertis.",
   alternates: { canonical: "/dossier/sst" },
   openGraph: {
     title: "Ressources SST — Sauveteur Secouriste du Travail",
@@ -41,87 +33,7 @@ export const metadata = {
   },
 };
 
-const referentiels: DocumentItem[] = [
-  {
-    icon: BookOpen,
-    title: "Guide de données techniques SST 2024",
-    description:
-      "Dernière version du guide technique INRS V9 : nouvelles séquences sur l'arrêt cardio-respiratoire, l'utilisation du DAE, l'évaluation respiratoire à 10 secondes, les compressions hémorragiques et les brûlures chimiques.",
-    href: "/docs/guide-donnees-techniques-sst-2024.pdf",
-    fileSize: "0.9 Mo",
-  },
-  {
-    icon: GraduationCap,
-    title: "Manuel du formateur SST",
-    description:
-      "Manuel d'accompagnement complet pour le formateur SST : lecture du référentiel de compétences, utilisation des grilles de certification et animation des outils pédagogiques INRS (PAP, plan d'intervention).",
-    href: "/docs/manuel-formateur-sst.pdf",
-    fileSize: "2.3 Mo",
-  },
-  {
-    icon: BookMarked,
-    title: "Aide-mémoire SST",
-    description:
-      "Aide-mémoire distribué aux apprenants à l'issue de la formation initiale SST et du recyclage MAC SST. Accès rapide aux connaissances essentielles : prévention des risques et conduite en cas d'accident.",
-    href: "/docs/aide-memoire-sst.pdf",
-    fileSize: "0.3 Mo",
-  },
-  {
-    icon: FileText,
-    title: "Document de référence SST",
-    description:
-      "Document de référence du dispositif SST INRS. Cadre, objectifs de formation, procédures de certification, modalités de mise en œuvre et rôles des acteurs du dispositif.",
-    href: "/docs/document-reference-sst.pdf",
-    fileSize: "1.0 Mo",
-  },
-  {
-    icon: Award,
-    title: "Cahier des charges habilitation SST",
-    description:
-      "Cahier des charges relatif à l'habilitation SST par l'INRS et la CARSAT. Preuves techniques et pédagogiques attendues, critères d'évaluation pour les organismes souhaitant délivrer la formation SST.",
-    href: "/docs/cahier-charges-habilitation-sst.pdf",
-    fileSize: "0.3 Mo",
-  },
-  {
-    icon: ClipboardCheck,
-    title: "Plan d'action prévention PAP (dématérialisé)",
-    description:
-      "Outil pédagogique INRS conçu pour les formations SST. Archive contenant le PAP dématérialisé à installer : animation du plan d'action prévention et démonstration aux apprenants.",
-    href: "/docs/plan-actions-prevention-pap.zip",
-    fileSize: "2.3 Mo",
-    fileType: "ZIP",
-  },
-];
-
 const ressourcesFormateur: DocumentItem[] = [
-  {
-    icon: Layout,
-    title: "Plan d'intervention SST (PREFAS)",
-    description:
-      "Animation du PREFAS et plan d'intervention dématérialisé pour les exercices de mise en situation en formation SST.",
-    restricted: true,
-  },
-  {
-    icon: Video,
-    title: "Vidéos techniques INRS",
-    description:
-      "Bibliothèque vidéo des techniques en formation SST conformément au référentiel INRS V9. Démonstrations gestuelles, mises en situation et corrections.",
-    restricted: true,
-  },
-  {
-    icon: ClipboardCheck,
-    title: "Grille de certification SST",
-    description:
-      "Grille officielle de certification des compétences du SST. Critères d'évaluation par domaine de compétences.",
-    restricted: true,
-  },
-  {
-    icon: ClipboardCheck,
-    title: "Grille de certification MAC SST",
-    description:
-      "Grille de certification du maintien et actualisation des compétences SST. Évaluation des compétences lors du recyclage.",
-    restricted: true,
-  },
   {
     icon: ListChecks,
     title: "Déroulé pédagogique SST",
@@ -129,23 +41,9 @@ const ressourcesFormateur: DocumentItem[] = [
       "Trame complète du déroulé pédagogique de la formation SST : séquences, durées, objectifs, méthodes et supports recommandés.",
     restricted: true,
   },
-  {
-    icon: ImageIcon,
-    title: "Logos SST (vert & rouge)",
-    description:
-      "Téléchargement des logos officiels SST vert et rouge à apposer sur les attestations et supports de communication formateur.",
-    restricted: true,
-  },
 ];
 
 const outilsAnimation: DocumentItem[] = [
-  {
-    icon: Layout,
-    title: "Planches TUTOPREV — chasse aux risques",
-    description:
-      "Ensemble des planches de situations dangereuses TUTOPREV INRS pour les exercices de repérage de risques en formation SST.",
-    restricted: true,
-  },
   {
     icon: Gamepad2,
     title: "Jeu de cartes PREV-ACTEURS",
@@ -212,7 +110,7 @@ export default function DossierSstPage() {
       />
       <PageShell
       title="Ressources SST — Sauveteur Secouriste du Travail"
-      subtitle="Référentiels INRS V9, manuels formateur, aide-mémoires, grilles de certification et outils d'animation pour conduire et faire évoluer vos formations SST et MAC SST."
+      subtitle="Déroulé pédagogique, outils d'animation et documents administratifs pour préparer vos formations SST et MAC SST."
       breadcrumbs={[
         { label: "Espace formateur", href: "/dossier" },
         { label: "SST" },
@@ -224,27 +122,20 @@ export default function DossierSstPage() {
           <div className="lg:col-span-7 space-y-5 text-[color:var(--brand-gray-medium)] leading-relaxed">
             <span className="eyebrow">
               <HeartPulse className="size-3.5" />
-              SST · Référentiel INRS V9
+              SST · Espace formateur
             </span>
             <h2 className="text-[color:var(--brand-charcoal)]">
               Tout ce qu'il faut pour conduire une formation{" "}
               <span className="text-[color:var(--brand-red)]">SST conforme</span>.
             </h2>
             <p className="text-lg">
-              Cette section rassemble l'ensemble des ressources documentaires
-              pour les formateurs SST : référentiels officiels INRS, manuels,
-              aide-mémoires apprenants, grilles d'évaluation et outils
-              d'animation. Tout ce qu'il faut pour préparer, animer et
-              certifier une session SST ou MAC SST.
+              Cette section présente les supports d'animation et les documents
+              administratifs utiles aux formateurs SST pour préparer et animer
+              une session SST ou MAC SST.
             </p>
             <p>
-              Les documents{" "}
-              <strong className="text-[color:var(--brand-charcoal)]">
-                publics
-              </strong>{" "}
-              sont en téléchargement direct. Les supports réservés aux
-              formateurs missionnés Alertis sont accessibles sur demande à la
-              coordination pédagogique.
+              Ces supports sont réservés aux formateurs missionnés par Alertis et
+              transmis sur demande par la coordination pédagogique.
             </p>
           </div>
           <div className="lg:col-span-5">
@@ -268,25 +159,13 @@ export default function DossierSstPage() {
         </div>
       </section>
 
-      {/* Référentiels officiels (public) */}
-      <section className="py-16 lg:py-20 bg-[color:var(--brand-cream)]">
-        <div className="mx-auto max-w-6xl px-6 lg:px-10">
-          <DocumentList
-            eyebrow="Référentiels officiels · Téléchargement libre"
-            title="Documents INRS de référence"
-            description="Les référentiels et guides officiels publiés par l'INRS, en accès libre. Ces documents font foi et servent de cadre à toute formation SST conduite en France."
-            items={referentiels}
-          />
-        </div>
-      </section>
-
       {/* Ressources formateur (sur demande) */}
       <section className="py-16 lg:py-20 bg-white">
         <div className="mx-auto max-w-6xl px-6 lg:px-10">
           <DocumentList
             eyebrow="Ressources formateur · Accès Alertis"
             title="Supports de mise en œuvre"
-            description="Supports pédagogiques internes Alertis : plan d'intervention dématérialisé, vidéos techniques, grilles de certification, déroulés pédagogiques. Réservés aux formateurs SST missionnés."
+            description="Support pédagogique interne Alertis. Réservé aux formateurs SST missionnés."
             items={ressourcesFormateur}
           />
         </div>
@@ -298,7 +177,7 @@ export default function DossierSstPage() {
           <DocumentList
             eyebrow="Outils d'animation"
             title="Mises en situation et serious games"
-            description="Outils ludiques et pédagogiques pour engager les apprenants : planches TUTOPREV, jeux PREV-ACTEURS, LudoPrev CARSAT, bandes sonores SNA, vidéos de mise en contexte."
+            description="Outils ludiques et pédagogiques pour engager les apprenants : jeux PREV-ACTEURS, LudoPrev CARSAT, bandes sonores SNA, vidéos de mise en contexte."
             items={outilsAnimation}
           />
         </div>

@@ -3,9 +3,6 @@ import Link from "next/link";
 import {
   Accessibility,
   BookOpen,
-  FileText,
-  ClipboardCheck,
-  Eye,
   HeartHandshake,
   Factory,
   Building2,
@@ -24,7 +21,7 @@ import {
 export const metadata = {
   title: "Ressources PRAP IBC & 2S — Prévention des Risques liés à l'Activité Physique",
   description:
-    "Documents de référence INRS pour la PRAP IBC (industrie, BTP, commerce) et PRAP 2S (sanitaire et social). Manuel acteur, fiches d'observation, supports formateur.",
+    "Supports d'animation Alertis pour la PRAP IBC (industrie, BTP, commerce) et PRAP 2S (sanitaire et social), sur demande pour les formateurs missionnés.",
   alternates: { canonical: "/dossier/prap" },
   openGraph: {
     title: "Ressources PRAP IBC & 2S — Prévention des Risques liés à l'Activité Physique",
@@ -32,37 +29,6 @@ export const metadata = {
     type: "website",
   },
 };
-
-const documentsCommuns: DocumentItem[] = [
-  {
-    icon: BookOpen,
-    title: "Document de référence PRAP",
-    description:
-      "Document de référence INRS du dispositif PRAP. Cadre, objectifs et architecture du dispositif Prévention des Risques liés à l'Activité Physique.",
-    restricted: true,
-  },
-  {
-    icon: FileText,
-    title: "Manuel formation acteur PRAP IBC & 2S",
-    description:
-      "Manuel d'accompagnement complet pour le formateur PRAP, couvrant les deux secteurs (IBC et 2S). Méthodologie, supports d'animation et progression pédagogique.",
-    restricted: true,
-  },
-  {
-    icon: Eye,
-    title: "Fiche d'observation et d'analyse — Acteur PRAP",
-    description:
-      "Grille d'observation et d'analyse à compléter par l'acteur PRAP dans son environnement de travail. Identification des risques liés à l'activité physique et propositions d'amélioration.",
-    restricted: true,
-  },
-  {
-    icon: ClipboardCheck,
-    title: "Fiche d'observation et d'analyse — Formateur PRAP",
-    description:
-      "Outil d'évaluation pour le formateur : observation des compétences de l'acteur PRAP lors des mises en situation et de l'analyse d'une situation de travail réelle.",
-    restricted: true,
-  },
-];
 
 const supportsIbc: DocumentItem[] = [
   {
@@ -122,7 +88,7 @@ export default function DossierPrapPage() {
           <div className="lg:col-span-7 space-y-5 text-[color:var(--brand-gray-medium)] leading-relaxed">
             <span className="eyebrow">
               <Accessibility className="size-3.5" />
-              PRAP · Référentiel INRS
+              PRAP · Espace formateur
             </span>
             <h2 className="text-[color:var(--brand-charcoal)]">
               Prévenir les{" "}
@@ -147,9 +113,7 @@ export default function DossierPrapPage() {
               (Sanitaire et Social).
             </p>
             <p>
-              L'ensemble des supports PRAP est diffusé selon le cadre INRS et
-              ses centres habilités. Les ressources ci-dessous sont
-              accessibles aux formateurs missionnés Alertis sur demande à la
+              Les ressources ci-dessous sont accessibles aux formateurs missionnés Alertis sur demande à la
               coordination pédagogique.
             </p>
           </div>
@@ -171,18 +135,6 @@ export default function DossierPrapPage() {
               </div>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* Documents communs (INRS) */}
-      <section className="py-16 lg:py-20 bg-[color:var(--brand-cream)]">
-        <div className="mx-auto max-w-6xl px-6 lg:px-10">
-          <DocumentList
-            eyebrow="Documents communs · Référentiel INRS"
-            title="Cadre PRAP — IBC & 2S"
-            description="Documents structurants du dispositif PRAP, communs aux deux secteurs. Diffusion encadrée par l'INRS — accès via la coordination pédagogique Alertis."
-            items={documentsCommuns}
-          />
         </div>
       </section>
 

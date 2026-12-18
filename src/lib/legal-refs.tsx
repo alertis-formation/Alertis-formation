@@ -15,7 +15,6 @@ const CODE_HINTS: Record<string, string> = {
 
 // Direct URLs for specific norms / regulations not hosted on Legifrance
 const FIXED_URLS: Record<string, string> = {
-  "NF C18-510": "https://www.upf.pf/sites/default/files/inrs_electricitenorme_2.pdf",
   "DT-DICT": "https://entreprendre.service-public.gouv.fr/vosdroits/F23491",
 };
 
@@ -44,11 +43,6 @@ const PATTERNS: Array<{
   {
     regex: /\bd[ée]cret(?:\s+n[°o])?\s*\d{4}-\d{1,4}\b/gi,
     toHref: (m) => LEGIFRANCE_SEARCH + encodeURIComponent(m),
-  },
-  // Norme NF C18-510 → INRS PDF
-  {
-    regex: /\bNF\s+C18-510\b/g,
-    toHref: () => FIXED_URLS["NF C18-510"],
   },
   // DT-DICT → service-public.fr
   {

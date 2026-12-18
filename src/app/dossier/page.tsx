@@ -56,11 +56,11 @@ const resources: Resource[] = [
     title: "Sauveteur Secouriste du Travail",
     shortLabel: "SST",
     description:
-      "Référentiels INRS V9, manuel formateur, aide-mémoire, grilles de certification, plans d'action prévention et outils d'animation pour préparer et conduire vos sessions SST et MAC SST.",
+      "Déroulé pédagogique, outils d'animation et documents administratifs pour préparer vos sessions SST et MAC SST, sur demande pour les formateurs missionnés.",
     image: "/formations/formation-sst-sauveteur-secouriste-du-travail.jpg",
     href: "/dossier/sst",
     cta: "Consulter les ressources SST",
-    stats: { publics: 6, surDemande: 14 },
+    stats: { publics: 0, surDemande: 8 },
   },
   {
     icon: Flame,
@@ -100,11 +100,11 @@ const resources: Resource[] = [
     title: "PRAP IBC & 2S",
     shortLabel: "PRAP",
     description:
-      "Cadre PRAP INRS et supports adaptés aux deux secteurs : Industrie/BTP/Commerce (IBC) et Sanitaire/Social (2S). Manuel acteur, fiches d'observation, livrets participants.",
+      "Supports adaptés aux deux secteurs : Industrie/BTP/Commerce (IBC) et Sanitaire/Social (2S). Déroulés pédagogiques et livrets participants, sur demande.",
     image: "/formations/formation-prap-ibc.jpg",
     href: "/dossier/prap",
     cta: "Consulter les ressources PRAP",
-    stats: { publics: 0, surDemande: 8 },
+    stats: { publics: 0, surDemande: 4 },
   },
 ];
 
@@ -172,7 +172,7 @@ const memberAreas: MemberArea[] = [
     icon: HeartPulse,
     title: "Pack Formation SST",
     description:
-      "Ressources officielles pour conduire une formation SST : référentiel INRS V9, fiches de séquence, grilles d'évaluation et supports stagiaires.",
+      "Ressources officielles pour conduire une formation SST : déroulé pédagogique, fiches de séquence et supports stagiaires.",
     image: "/formations/formation-formateur-sst.jpg",
     audience: "Formateurs SST missionnés",
   },
