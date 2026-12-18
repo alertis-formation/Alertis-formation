@@ -87,6 +87,17 @@ const nextConfig: NextConfig = {
         destination: "/articles",
         permanent: true,
       },
+      // Articles retirés (18/12/2026)
+      {
+        source: "/acceder-au-quickplace-cloud-inrs-pour-la-formation-sst-mot-de-passe-sst",
+        destination: "/articles",
+        permanent: true,
+      },
+      {
+        source: "/acceder-au-quickplace-cloud-inrs-pour-la-formation-prap-mot-de-passe-prap",
+        destination: "/articles",
+        permanent: true,
+      },
       // WP feed endpoints → our RSS
       {
         source: "/feed",
