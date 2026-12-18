@@ -261,6 +261,7 @@ export const articleSlugs = [
   "melange-produits-entretien-gaz-toxique-travail-prevention-conduite-a-tenir",
   "decorations-fin-annee-bureau-sapin-guirlandes-prevention-incendie-locaux",
   "plats-temoins-restauration-collective-prelevement-conservation-obligations-haccp",
+  "transpalettes-diables-chariots-manuels-prevention-tms-poussee-traction",
 ] as const;
 
 /**
@@ -10477,6 +10478,34 @@ export const articles: Record<string, Article> = {
       { type: "p", text: "Après le délai de conservation, les échantillons sont éliminés selon la procédure prévue. En cas de suspicion de toxi-infection, ils sont mis de côté, étiquetés et tenus à disposition des autorités sanitaires, sans être jetés ni manipulés." },
       { type: "p", text: "Référence officielle : arrêté du 21 décembre 2009 relatif aux règles sanitaires applicables aux activités de commerce de détail, d\'entreposage et de transport de produits et denrées alimentaires." },
       { type: "cta", text: "Pour former vos équipes à l\'hygiène et à la méthode HACCP,", label: "prenez contact via notre page dédiée", href: "/contact" },
+    ],
+  },  "transpalettes-diables-chariots-manuels-prevention-tms-poussee-traction": {
+    title: "Transpalettes, diables et chariots manuels : limiter les TMS à la poussée et à la traction",
+    excerpt: "Un transpalette ou un diable réduit le port de charges, mais pas l'effort de poussée. Entretien, sol, charge et formation : les leviers concrets pour protéger les épaules et le dos.",
+    publishedAt: "2026-12-18",
+    category: "Ergonomie",
+    readingTime: 5,
+    image: "/images/articles/transpalettes-diables-chariots-manuels-prevention-tms-poussee-traction.jpg",
+    content: [
+      { type: "p", text: "Remplacer le port de charges par un transpalette manuel ou un diable est un réflexe de prévention courant. Il est justifié, mais il déplace l'effort plutôt qu'il ne le supprime : le salarié pousse, tire, freine et manoeuvre. Sur un équipement mal entretenu ou un sol dégradé, ces efforts restent élevés et sollicitent épaules, poignets et bas du dos." },
+      { type: "h2", text: "Pourquoi l'aide mécanique ne suffit pas" },
+      { type: "p", text: "Le Code du travail demande d'abord d'éviter la manutention manuelle de charges, puis, à défaut, de mettre à disposition des aides adaptées (articles R4541-1 à R4541-11). Un chariot manuel répond à cette logique, à condition que l'effort restant soit réellement acceptable. Une charge lourde, un démarrage à l'arrêt ou un virage serré peuvent concentrer un effort important sur quelques secondes." },
+      { type: "p", text: "Les TMS apparaissent rarement après un seul geste. Ils résultent de la répétition : vingt, cinquante ou cent déplacements par poste, avec des roues usées et un timon mal réglé. C'est cette répétition que l'évaluation des risques doit mesurer, conformément à l'article L.4121-1." },
+      { type: "h2", text: "Les quatre facteurs qui font monter l'effort" },
+      { type: "ul", items: ["l'état des roues et des roulements : une roue voilée ou encrassée multiplie l'effort au démarrage ;", "le sol : joints, seuils, pentes, revêtement abîmé ou humide ;", "la charge : poids, mauvaise répartition sur la palette ou le diable, hauteur qui masque la vue ;", "le parcours : virages, portes étroites, encombrement, croisements avec d'autres flux."] },
+      { type: "p", text: "Ces facteurs se corrigent presque tous sans investissement lourd. Un entretien régulier des roues, une réparation des seuils et un rangement des allées coûtent moins cher qu'un arrêt de travail pour épaule." },
+      { type: "h2", text: "Entretenir et vérifier le matériel" },
+      { type: "p", text: "Un transpalette doit être contrôlé régulièrement : roues, fourches, timon, frein le cas échéant, absence de jeu et de fuite sur les modèles hydrauliques. Le salarié qui l'utilise doit pouvoir signaler un défaut simplement, et le matériel douteux doit être retiré du service avec un marquage visible." },
+      { type: "h3", text: "Un repérage rapide avant chaque prise de poste" },
+      { type: "p", text: "Quelques secondes suffisent : roues propres, fourches non tordues, timon qui revient en position, levage et descente fluides. Une consigne affichée près de la zone de stockage et un point de signalement simple rendent ce geste durable." },
+      { type: "h2", text: "Adopter les bons gestes de poussée et de traction" },
+      { type: "p", text: "Dans la mesure du possible, on pousse plutôt qu'on ne tire, le dos droit, les bras proches du corps, en utilisant le poids du corps et l'appui des jambes. On évite de tirer en marche arrière sans visibilité et de pousser en torsion. Les trajectoires en virage se préparent à l'avance, à vitesse réduite." },
+      { type: "ul", items: ["démarrer lentement pour limiter le pic d'effort initial ;", "garder la charge basse et stable, sans dépasser la capacité indiquée ;", "ne jamais tirer un chariot chargé en descente ni le retenir à la force des bras ;", "faire appel à un collègue ou à une aide motorisée pour les charges et les pentes importantes."] },
+      { type: "p", text: "Ces gestes s'apprennent et se répètent. La formation PRAP permet de les travailler sur le poste réel, avec les équipements de l'entreprise et les contraintes du site." },
+      { type: "h2", text: "Quand passer à une aide motorisée" },
+      { type: "p", text: "Si les charges, les distances ou les cadences restent élevées malgré un matériel en bon état, l'étape suivante est un transpalette électrique ou une aide à la traction. Ce choix se discute avec les utilisateurs, le CSE et le médecin du travail. Il entraîne de nouvelles obligations, notamment la formation à la conduite de l'équipement." },
+      { type: "p", text: "Référence officielle : articles R4541-1 à R4541-11 du Code du travail relatifs à la manutention manuelle des charges ; article L.4121-1 du Code du travail (obligation générale de prévention de l'employeur)." },
+      { type: "cta", text: "Pour former vos équipes à la prévention des TMS et à la manutention,", label: "découvrez notre formation PRAP", href: "/formations/prap" },
     ],
   },
 };
