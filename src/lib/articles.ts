@@ -262,6 +262,7 @@ export const articleSlugs = [
   "decorations-fin-annee-bureau-sapin-guirlandes-prevention-incendie-locaux",
   "plats-temoins-restauration-collective-prelevement-conservation-obligations-haccp",
   "transpalettes-diables-chariots-manuels-prevention-tms-poussee-traction",
+  "tranchees-terrassement-risque-ensevelissement-prevention-conduite-a-tenir",
 ] as const;
 
 /**
@@ -10506,6 +10507,33 @@ export const articles: Record<string, Article> = {
       { type: "p", text: "Si les charges, les distances ou les cadences restent élevées malgré un matériel en bon état, l'étape suivante est un transpalette électrique ou une aide à la traction. Ce choix se discute avec les utilisateurs, le CSE et le médecin du travail. Il entraîne de nouvelles obligations, notamment la formation à la conduite de l'équipement." },
       { type: "p", text: "Référence officielle : articles R4541-1 à R4541-11 du Code du travail relatifs à la manutention manuelle des charges ; article L.4121-1 du Code du travail (obligation générale de prévention de l'employeur)." },
       { type: "cta", text: "Pour former vos équipes à la prévention des TMS et à la manutention,", label: "découvrez notre formation PRAP", href: "/formations/prap" },
+    ],
+  },
+  "tranchees-terrassement-risque-ensevelissement-prevention-conduite-a-tenir": {
+    title: "Tranchées et terrassements : prévenir l'ensevelissement et savoir réagir",
+    excerpt: "Un éboulement de tranchée ensevelit en quelques secondes et les secours directs sont risqués. Prévention à l'amont, règles de proximité et conduite à tenir avant l'arrivée des secours.",
+    publishedAt: "2026-12-19",
+    category: "Prévention",
+    readingTime: 5,
+    image: "/images/articles/tranchees-terrassement-risque-ensevelissement-prevention-conduite-a-tenir.jpg",
+    content: [
+      { type: "p", text: "Une tranchée paraît stable tant qu'elle est sèche et que ses parois tiennent debout. L'éboulement, lui, survient sans signe annonciateur : quelques centaines de kilos de terre suffisent pour immobiliser un salarié et comprimer son thorax. Le risque concerne les chantiers de réseaux, de fondations, mais aussi les interventions ponctuelles de dépannage sur une canalisation enterrée." },
+      { type: "h2", text: "Pourquoi une tranchée s'effondre" },
+      { type: "p", text: "La stabilité d'une paroi dépend de la nature du sol, de sa teneur en eau et de la profondeur de la fouille. Une pluie récente, la présence d'une nappe, des vibrations d'engins ou une ancienne canalisation qui fuit fragilisent un terrain pourtant sain la veille. Un tas de déblais déposé trop près du bord ajoute une charge sur la paroi et accélère la rupture." },
+      { type: "p", text: "La profondeur n'est pas le seul critère. Une fouille d'un mètre cinquante suffit à ensevelir un adulte debout, et les accidents graves surviennent souvent sur des tranchées jugées trop courtes ou trop rapides pour être étayées." },
+      { type: "h2", text: "Prévenir avant d'ouvrir la fouille" },
+      { type: "p", text: "L'employeur doit évaluer le risque et en tirer des mesures de prévention hiérarchisées, selon les principes généraux de L.4121-1 et L.4121-2. Pour une tranchée, l'évaluation s'appuie sur une reconnaissance du terrain, un repérage des réseaux enterrés et un choix de méthode adapté : talutage, blindage ou étaiement." },
+      { type: "ul", items: ["faire reconnaître le sol et repérer les réseaux avant le démarrage ;", "taluter la paroi selon un angle adapté, ou la protéger par un blindage ;", "stocker déblais et matériaux à distance du bord de la fouille ;", "prévoir un accès sécurisé (échelle) et une sortie rapide à moins de quelques pas de chaque poste ;", "interdire la présence dans la fouille tant que la protection n'est pas posée."] },
+      { type: "h2", text: "Organiser le chantier et la coactivité" },
+      { type: "p", text: "Le conducteur d'engin, le canalisateur et le chef de chantier doivent se comprendre sans ambiguïté. Un balisage empêche le passage à proximité du bord, et la circulation des engins est tenue à distance des fouilles ouvertes. Un chantier qui intervient avec plusieurs entreprises demande une coordination écrite : qui ouvre, qui vérifie, qui referme." },
+      { type: "p", text: "Un contrôle visuel de la fouille avant chaque reprise de travail est indispensable : fissures en tête de talus, suintement d'eau, affaissement du bord, chute de petits blocs. En cas de doute, personne ne descend et le responsable décide de la suite." },
+      { type: "h2", text: "Conduite à tenir en cas d'ensevelissement" },
+      { type: "p", text: "Le premier réflexe est de ne pas descendre dans la fouille. Une seconde coulée peut ensevelir le sauveteur à son tour. Il faut arrêter les engins, éloigner les personnes du bord, puis faire alerter immédiatement les secours en précisant le lieu, le nombre de victimes et le fait qu'elles sont ensevelies." },
+      { type: "p", text: "Si la victime est visible, les secours demandent de dégager en priorité les voies aériennes : le visage, la bouche et le nez, avec les mains plutôt qu'avec un outil, et si cela peut se faire sans danger pour le sauveteur. Une victime dégagée qui ne répond pas et ne respire pas relève d'un arrêt cardiaque : réanimation et défibrillateur sans attendre." },
+      { type: "h3", text: "Après le dégagement" },
+      { type: "p", text: "Une victime ensevelie peut sembler aller bien, puis se dégrader. La compression prolongée du thorax ou d'un membre cache des lésions internes. Elle doit toujours être examinée par un médecin et surveillée jusqu'à la prise en charge. Le sauveteur secouriste du travail protège, alerte, puis secourt, dans cet ordre." },
+      { type: "p", text: "Référence officielle : Code du travail, articles L.4121-1 et L.4121-2 relatifs aux obligations générales de prévention de l'employeur." },
+      { type: "cta", text: "Pour former vos équipes aux gestes de secours en situation d'accident grave,", label: "découvrez notre formation SST", href: "/formations/sst" },
     ],
   },
 };
