@@ -263,6 +263,7 @@ export const articleSlugs = [
   "plats-temoins-restauration-collective-prelevement-conservation-obligations-haccp",
   "transpalettes-diables-chariots-manuels-prevention-tms-poussee-traction",
   "tranchees-terrassement-risque-ensevelissement-prevention-conduite-a-tenir",
+  "fumees-de-soudage-captage-ventilation-protection-prevention-employeur",
 ] as const;
 
 /**
@@ -10534,6 +10535,33 @@ export const articles: Record<string, Article> = {
       { type: "p", text: "Une victime ensevelie peut sembler aller bien, puis se dégrader. La compression prolongée du thorax ou d'un membre cache des lésions internes. Elle doit toujours être examinée par un médecin et surveillée jusqu'à la prise en charge. Le sauveteur secouriste du travail protège, alerte, puis secourt, dans cet ordre." },
       { type: "p", text: "Référence officielle : Code du travail, articles L.4121-1 et L.4121-2 relatifs aux obligations générales de prévention de l'employeur." },
       { type: "cta", text: "Pour former vos équipes aux gestes de secours en situation d'accident grave,", label: "découvrez notre formation SST", href: "/formations/sst" },
+    ],
+  },
+  "fumees-de-soudage-captage-ventilation-protection-prevention-employeur": {
+    title: "Fumées de soudage : captage, ventilation et protection des soudeurs",
+    excerpt: "Les fumées de soudage sont classées cancérogènes avérés. Captage à la source, ventilation générale et protection respiratoire : l'ordre des mesures à appliquer dans l'atelier.",
+    publishedAt: "2026-12-20",
+    category: "Prévention",
+    readingTime: 5,
+    image: "/images/articles/fumees-de-soudage-captage-ventilation-protection-prevention-employeur.jpg",
+    content: [
+      { type: "p", text: "Le soudeur voit l'arc, les étincelles, les projections. Il voit moins le panache de fumée qui monte devant son visage, et qui contient des particules métalliques très fines et des gaz. Ce risque est chronique : il se joue sur des années d'exposition, avec des effets sur les voies respiratoires et, à long terme, un risque de cancer." },
+      { type: "h2", text: "Ce que contiennent les fumées de soudage" },
+      { type: "p", text: "Les fumées naissent de la vaporisation du métal d'apport, du métal de base et des revêtements, puis de leur recondensation en particules. Leur composition dépend du procédé et des matériaux : fer, manganèse, chrome et nickel sur l'inox, zinc sur l'acier galvanisé. À ces particules s'ajoutent des gaz comme l'ozone et les oxydes d'azote, produits par l'arc." },
+      { type: "p", text: "Le Centre international de recherche sur le cancer (CIRC) a classé en 2017 les fumées de soudage comme cancérogènes avérés pour l'homme (groupe 1). Pour l'employeur, cela place le soudage dans le champ de la prévention du risque cancérogène, avec les articles R4412-59 et suivants du Code du travail." },
+      { type: "h2", text: "Évaluer l'exposition avant de choisir les mesures" },
+      { type: "p", text: "L'évaluation du risque chimique, intégrée au DUERP, doit identifier chaque poste de soudage : procédé, matériaux, durée d'arc par jour, taille et ventilation du local. Les fiches de données de sécurité des produits d'apport et des revêtements renseignent sur les substances émises. Des mesures d'exposition par un organisme compétent permettent de comparer les résultats aux valeurs limites applicables." },
+      { type: "p", text: "Les postes les plus exposés ne sont pas toujours ceux que l'on croit : soudage en espace réduit, travail en cabine peu ventilée, reprises de meulage sur pièces peintes ou galvanisées, soudage sur chantier en intérieur." },
+      { type: "h2", text: "Agir dans l'ordre : source, local, individu" },
+      { type: "p", text: "Les principes généraux de prévention (L.4121-2) imposent de supprimer ou réduire le danger à la source avant de recourir à la protection individuelle. Appliqué au soudage, l'ordre est clair." },
+      { type: "ul", items: ["supprimer ou réduire l'émission : choix du procédé, réglage des paramètres, nettoyage préalable des pièces dégraissées ou revêtues ;", "capter les fumées au plus près de l'arc : torche aspirante, bras articulé, table aspirante ou hotte mobile ;", "assurer un renouvellement d'air du local, sans que la ventilation générale ne rabatte le panache vers le visage ;", "fournir une protection respiratoire quand les mesures collectives ne suffisent pas ou en complément, pour les interventions ponctuelles."] },
+      { type: "h3", text: "Positionner correctement le captage" },
+      { type: "p", text: "Un captage efficace se règle au poste. Une buse trop éloignée de l'arc perd l'essentiel de son efficacité, et un courant d'air transversal disperse les fumées. Le soudeur doit pouvoir déplacer le dispositif et le repositionner sans perdre de temps, sinon il finit par ne plus l'utiliser." },
+      { type: "h2", text: "Protection respiratoire, entretien et suivi" },
+      { type: "p", text: "Quand un appareil respiratoire est nécessaire, il doit être adapté aux particules et aux gaz, compatible avec la cagoule ou l'écran de soudage, et ajusté au visage. Les systèmes à ventilation assistée intégrés à la cagoule sont courants en soudage. Les filtres sont changés selon les consignes du fabricant, et le dispositif de captage est vérifié régulièrement : débit, filtres, conduits." },
+      { type: "p", text: "Les salariés exposés à un agent cancérogène relèvent d'un suivi individuel renforcé de leur état de santé, organisé avec le service de prévention et de santé au travail. L'employeur tient aussi compte des autres risques du poste, notamment les rayonnements optiques et le risque d'incendie lié aux projections." },
+      { type: "p", text: "Référence officielle : Code du travail, articles L.4121-1 et L.4121-2 (obligations générales de prévention) et articles R4412-59 et suivants (prévention du risque cancérogène, mutagène ou toxique pour la reproduction). Classement des fumées de soudage en groupe 1 par le Centre international de recherche sur le cancer, 2017." },
+      { type: "cta", text: "Pour sensibiliser vos équipes aux risques de leurs postes,", label: "prenez contact via notre page dédiée", href: "/contact" },
     ],
   },
 };
