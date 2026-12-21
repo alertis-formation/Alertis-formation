@@ -264,6 +264,7 @@ export const articleSlugs = [
   "transpalettes-diables-chariots-manuels-prevention-tms-poussee-traction",
   "tranchees-terrassement-risque-ensevelissement-prevention-conduite-a-tenir",
   "fumees-de-soudage-captage-ventilation-protection-prevention-employeur",
+  "verification-thermometres-sondes-restauration-haccp-controle-temperature",
 ] as const;
 
 /**
@@ -10562,6 +10563,34 @@ export const articles: Record<string, Article> = {
       { type: "p", text: "Les salariés exposés à un agent cancérogène relèvent d'un suivi individuel renforcé de leur état de santé, organisé avec le service de prévention et de santé au travail. L'employeur tient aussi compte des autres risques du poste, notamment les rayonnements optiques et le risque d'incendie lié aux projections." },
       { type: "p", text: "Référence officielle : Code du travail, articles L.4121-1 et L.4121-2 (obligations générales de prévention) et articles R4412-59 et suivants (prévention du risque cancérogène, mutagène ou toxique pour la reproduction). Classement des fumées de soudage en groupe 1 par le Centre international de recherche sur le cancer, 2017." },
       { type: "cta", text: "Pour sensibiliser vos équipes aux risques de leurs postes,", label: "prenez contact via notre page dédiée", href: "/contact" },
+    ],
+  },
+  "verification-thermometres-sondes-restauration-haccp-controle-temperature": {
+    title: "Thermomètres et sondes en restauration : vérifier la justesse des mesures",
+    excerpt: "Un relevé de température n'a de valeur que si l'appareil est juste. Méthode simple de vérification à l'eau glacée, fréquence, traçabilité et conduite à tenir en cas d'écart.",
+    publishedAt: "2026-12-21",
+    category: "Hygiène alimentaire",
+    readingTime: 5,
+    image: "/images/articles/verification-thermometres-sondes-restauration-haccp-controle-temperature.jpg",
+    content: [
+      { type: "p", text: "Chambre froide à 3 °C, plat refroidi à 10 °C en moins de deux heures, viande cuite à cœur : toute la maîtrise sanitaire d'une cuisine repose sur des chiffres. Si le thermomètre dérive de deux ou trois degrés, les enregistrements sont rassurants mais faux. La vérification de l'appareil fait partie du dispositif de contrôle." },
+      { type: "h2", text: "Pourquoi un thermomètre doit être vérifié" },
+      { type: "p", text: "Une sonde vieillit. Les chocs, les passages au lave-vaisselle, les écarts brutaux de température et l'usure de la pile ou de l'élément sensible modifient la mesure. L'écart est invisible à l'usage : l'affichage reste cohérent, seulement décalé." },
+      { type: "p", text: "Le règlement (CE) n° 852/2004 impose aux exploitants de mettre en place des procédures fondées sur les principes HACCP et de les tenir à jour. Des points critiques surveillés avec un appareil faussé ne sont plus réellement surveillés." },
+      { type: "h2", text: "Inventorier les appareils de mesure" },
+      { type: "p", text: "Commencez par lister tous les instruments qui servent à décider : sondes de pénétration, thermomètres infrarouges, afficheurs des enceintes froides, sondes des cellules de refroidissement, enregistreurs. Chacun reçoit un numéro, un emplacement et un usage. Les appareils de réserve sont inclus : ils servent le jour où la sonde principale tombe en panne." },
+      { type: "p", text: "Distinguez les appareils de contrôle, utilisés par le personnel, et les afficheurs fixes des équipements. Un thermomètre de contrôle de référence, conservé à part et peu manipulé, permet de comparer les autres." },
+      { type: "h2", text: "Une méthode de vérification à l'eau glacée" },
+      { type: "p", text: "La vérification à 0 °C se réalise sans matériel spécifique. Remplissez un récipient de glaçons pilés, ajoutez de l'eau propre jusqu'à obtenir une bouillie bien mélangée, patientez quelques minutes, puis plongez la sonde sans toucher les parois ni le fond. Attendez que l'affichage se stabilise et notez la valeur lue." },
+      { type: "ul", items: ["l'écart entre la valeur lue et 0 °C est calculé et consigné ;", "la tolérance acceptée est fixée à l'avance par l'établissement, en tenant compte de la précision indiquée par le fabricant ;", "au-delà de la tolérance, l'appareil est réglé si c'est possible, envoyé en étalonnage ou remplacé ;", "un appareil écarté est identifié clairement pour ne pas revenir en cuisine."] },
+      { type: "h3", text: "Et pour les températures chaudes" },
+      { type: "p", text: "Un second point de vérification vers 100 °C peut se faire dans l'eau en ébullition, en gardant à l'esprit que la température d'ébullition varie avec l'altitude et la pression. Pour un besoin de certitude ou de preuve documentée, un étalonnage par un laboratoire accrédité délivre un certificat de raccordement et reste la référence." },
+      { type: "h2", text: "Fréquence, traçabilité et réflexes" },
+      { type: "p", text: "Aucune fréquence unique n'est valable partout : elle dépend de l'usage, de la fragilité de l'appareil et de la criticité du point mesuré. Beaucoup d'établissements retiennent une vérification régulière à l'eau glacée, complétée à chaque choc, chute ou résultat douteux. L'important est de la fixer dans le plan de maîtrise sanitaire et de la tenir." },
+      { type: "p", text: "Chaque contrôle laisse une trace : date, appareil, valeur relevée, écart, décision, nom de l'opérateur. En cas d'écart, il faut réfléchir aux mesures déjà effectuées depuis la dernière vérification correcte. Si l'appareil était défaillant, les produits concernés sont réévalués, par exemple en comparant avec un second thermomètre." },
+      { type: "p", text: "Côté pratique, la sonde se nettoie et se désinfecte entre deux produits, jamais avec une même sonde sur du cru puis du cuit sans désinfection. Elle se range dans un étui propre, à l'abri des chocs." },
+      { type: "p", text: "Référence officielle : règlement (CE) n° 852/2004 du Parlement européen et du Conseil relatif à l'hygiène des denrées alimentaires (procédures fondées sur les principes HACCP)." },
+      { type: "cta", text: "Pour former vos équipes sur ce sujet,", label: "prenez contact via notre page dédiée", href: "/contact" },
     ],
   },
 };
