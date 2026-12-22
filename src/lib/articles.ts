@@ -265,6 +265,7 @@ export const articleSlugs = [
   "tranchees-terrassement-risque-ensevelissement-prevention-conduite-a-tenir",
   "fumees-de-soudage-captage-ventilation-protection-prevention-employeur",
   "verification-thermometres-sondes-restauration-haccp-controle-temperature",
+  "verglas-neige-gel-acces-entreprise-prevention-chutes-salage-deneigement",
 ] as const;
 
 /**
@@ -10591,6 +10592,34 @@ export const articles: Record<string, Article> = {
       { type: "p", text: "Côté pratique, la sonde se nettoie et se désinfecte entre deux produits, jamais avec une même sonde sur du cru puis du cuit sans désinfection. Elle se range dans un étui propre, à l'abri des chocs." },
       { type: "p", text: "Référence officielle : règlement (CE) n° 852/2004 du Parlement européen et du Conseil relatif à l'hygiène des denrées alimentaires (procédures fondées sur les principes HACCP)." },
       { type: "cta", text: "Pour former vos équipes sur ce sujet,", label: "prenez contact via notre page dédiée", href: "/contact" },
+    ],
+  },
+  "verglas-neige-gel-acces-entreprise-prevention-chutes-salage-deneigement": {
+    title: "Verglas et neige sur les accès : organiser le salage et le déneigement",
+    excerpt: "Parkings, cheminements, quais et escaliers extérieurs deviennent des zones de chute dès les premiers gels. Repères pour anticiper, répartir les rôles et tracer les passages de salage.",
+    publishedAt: "2026-12-22",
+    category: "Prévention",
+    readingTime: 5,
+    image: "/images/articles/verglas-neige-gel-acces-entreprise-prevention-chutes-salage-deneigement.jpg",
+    content: [
+      { type: "p", text: "Une nuit de gel suffit à transformer un parking ou une rampe d\'accès en patinoire. Les chutes de plain-pied de l\'hiver surviennent souvent dans les cinq premières minutes de la journée, quand les salariés arrivent. Le sujet se règle avant la première gelée, pas au moment où quelqu\'un glisse." },
+      { type: "h2", text: "Cartographier les zones à risque" },
+      { type: "p", text: "Le DUERP couvre déjà les chutes de plain-pied. Reste à l\'adapter à la saison : parcourez les accès extérieurs avec un regard d\'hiver. Les zones à traiter en priorité sont celles où l\'eau stagne, où l\'ombre empêche le dégel et où les passages sont nombreux." },
+      { type: "ul", items: ["parkings, trottoirs d\'accès et passages piétons ;", "escaliers, rampes et plans inclinés extérieurs ;", "quais de chargement et aires de livraison ;", "sorties de secours et chemins vers le point de rassemblement ;", "zones sous gouttières ou sous des écoulements de climatisation."] },
+      { type: "p", text: "Notez ces zones sur un plan simple, avec un ordre de traitement. Les issues de secours et les cheminements d\'évacuation passent en premier : un point de rassemblement impraticable rend l\'évacuation dangereuse." },
+      { type: "h2", text: "Prévoir le matériel avant le gel" },
+      { type: "p", text: "Le sel de déneigement, le sable ou les granulés antidérapants se stockent au sec, à portée de main, avant le premier épisode. Une pelle, un balai, un épandeur manuel et des bacs de sel à proximité des entrées évitent d\'improviser. Le sel perd en efficacité quand il fait très froid et abîme certains sols et végétaux : le sable ou un produit adapté prend alors le relais." },
+      { type: "p", text: "Les salariés chargés du déneigement sont eux aussi exposés : manutention de sacs, postures penchées, froid, chute. Prévoyez des chaussures antidérapantes, des gants, une tenue visible dans la pénombre et des gestes adaptés pour limiter le dos en charge." },
+      { type: "h2", text: "Désigner qui fait quoi, et à quelle heure" },
+      { type: "p", text: "Le salage est une tâche qui n\'appartient à personne tant qu\'elle n\'est pas attribuée. Nommez un responsable par site et un suppléant, définissez l\'heure de passage selon l\'horaire d\'arrivée des équipes et précisez qui décide, d\'après la météo, de déclencher le traitement. Pour un site en horaires décalés ou de nuit, le passage doit précéder la première prise de poste." },
+      { type: "p", text: "Sur un site partagé, la copropriété, le bailleur ou le gestionnaire du parc d\'activités peut être chargé du déneigement. L\'employeur reste responsable de la sécurité de ses salariés : il vérifie que le traitement est fait et prévoit une solution de repli s\'il ne l\'est pas." },
+      { type: "h3", text: "Une consigne simple pour les salariés" },
+      { type: "p", text: "Informez les équipes des cheminements traités et de ceux à éviter. Rappelez de signaler toute zone glissante, de marcher à petits pas sur le verglas et de garder les mains libres. Un affichage à l\'entrée et un message interne la veille d\'une alerte météo suffisent souvent." },
+      { type: "h2", text: "Tracer les passages et traiter les cas particuliers" },
+      { type: "p", text: "Un cahier ou une fiche de passage indique la date, l\'heure, les zones traitées et le produit utilisé. Cette trace montre que la prévention est organisée, et elle aide à ajuster le dispositif d\'un hiver à l\'autre. Si une zone ne peut pas être sécurisée, balisez-la et condamnez-la, avec un itinéraire de contournement." },
+      { type: "p", text: "Les personnes à mobilité réduite, les livreurs et les visiteurs sont aussi concernés. Un accès glissant sans solution alternative expose l\'entreprise autant qu\'une chute de salarié. Après un accident, analysez les faits : zone non traitée, horaire de passage trop tardif, produit inadapté. La correction se décide à partir de ces constats." },
+      { type: "p", text: "Référence officielle : Code du travail, articles L.4121-1 et L.4121-2 (obligations générales de prévention de l\'employeur et principes généraux), articles R4121-1 et suivants (évaluation des risques et DUERP)." },
+      { type: "cta", text: "Pour sensibiliser vos équipes aux chutes et aux risques de leurs postes,", label: "prenez contact via notre page dédiée", href: "/contact" },
     ],
   },
 };
