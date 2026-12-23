@@ -266,6 +266,7 @@ export const articleSlugs = [
   "fumees-de-soudage-captage-ventilation-protection-prevention-employeur",
   "verification-thermometres-sondes-restauration-haccp-controle-temperature",
   "verglas-neige-gel-acces-entreprise-prevention-chutes-salage-deneigement",
+  "air-comprime-compresseurs-risques-projection-pression-prevention-employeur",
 ] as const;
 
 /**
@@ -10620,6 +10621,33 @@ export const articles: Record<string, Article> = {
       { type: "p", text: "Les personnes à mobilité réduite, les livreurs et les visiteurs sont aussi concernés. Un accès glissant sans solution alternative expose l\'entreprise autant qu\'une chute de salarié. Après un accident, analysez les faits : zone non traitée, horaire de passage trop tardif, produit inadapté. La correction se décide à partir de ces constats." },
       { type: "p", text: "Référence officielle : Code du travail, articles L.4121-1 et L.4121-2 (obligations générales de prévention de l\'employeur et principes généraux), articles R4121-1 et suivants (évaluation des risques et DUERP)." },
       { type: "cta", text: "Pour sensibiliser vos équipes aux chutes et aux risques de leurs postes,", label: "prenez contact via notre page dédiée", href: "/contact" },
+    ],
+  },
+  "air-comprime-compresseurs-risques-projection-pression-prevention-employeur": {
+    title: "Air comprimé et compresseurs : prévenir projections, bruit et ruptures de flexible",
+    excerpt: "Soufflette, flexible, réservoir : l\'air comprimé semble anodin mais provoque des blessures sérieuses. Repères pour sécuriser l\'installation, les usages et la conduite à tenir.",
+    publishedAt: "2026-12-23",
+    category: "Prévention",
+    readingTime: 5,
+    image: "/images/articles/air-comprime-compresseurs-risques-projection-pression-prevention-employeur.jpg",
+    content: [
+      { type: "p", text: "L\'air comprimé alimente les outils pneumatiques, les soufflettes, les systèmes de serrage et de nombreuses machines. Il est tellement courant qu\'on le traite comme une simple commodité. Pourtant, un flexible qui fouette, une soufflette dirigée vers une personne ou un réservoir mal suivi peuvent causer des blessures graves." },
+      { type: "h2", text: "Les principaux risques à connaître" },
+      { type: "p", text: "Le premier risque est la projection : copeaux, poussières et particules chassés à grande vitesse vers les yeux ou la peau. Le deuxième est la rupture ou le décrochage d\'un flexible sous pression, qui fouette et peut frapper un opérateur. Le troisième tient à l\'énergie stockée dans les réservoirs et les circuits, qui reste présente après l\'arrêt du compresseur." },
+      { type: "p", text: "S\'y ajoutent le bruit des compresseurs et des échappements, les poussières remises en suspension par le soufflage et la chaleur dégagée par les machines. Le local technique doit donc être pensé comme une zone à risques à part entière." },
+      { type: "h2", text: "Sécuriser l\'installation" },
+      { type: "p", text: "Le réservoir, les soupapes de sécurité et les manomètres sont des équipements sous pression : leur exploitation suit des règles de suivi et de contrôle, notamment l\'arrêté du 15 mars 2000 relatif à l\'exploitation des équipements sous pression. Le fabricant précise dans sa notice les contrôles à réaliser et leur périodicité. Cette notice reste la première référence." },
+      { type: "ul", items: ["soupapes de sécurité en état et jamais obturées ni modifiées ;", "purge régulière des condensats du réservoir, qui favorisent la corrosion ;", "flexibles et raccords adaptés à la pression du réseau, remplacés dès qu\'ils sont fissurés ou durcis ;", "dispositifs anti-fouettement ou câbles de retenue sur les raccords exposés ;", "local ventilé, dégagé, avec un accès réservé aux personnes autorisées."] },
+      { type: "h2", text: "Encadrer les usages à risque" },
+      { type: "p", text: "La soufflette est l\'usage le plus dangereux au quotidien. Un jet d\'air dirigé vers la peau peut faire pénétrer de l\'air sous la surface, et vers un visage, il projette des particules vers les yeux. Interdisez les jeux et le nettoyage de vêtements à la soufflette. Pour le nettoyage des postes, l\'aspiration est préférable au soufflage." },
+      { type: "p", text: "Dans les autres cas, imposez des embouts limiteurs de pression, des lunettes de protection fermées et une protection auditive si le bruit le justifie. Rappelez la règle d\'or : on ne dirige jamais un jet vers une personne, et on ne plie pas un flexible pour l\'arrêter." },
+      { type: "h3", text: "Intervenir sans surprise" },
+      { type: "p", text: "Avant tout démontage d\'un raccord, d\'un outil ou d\'un organe de la ligne, on coupe l\'alimentation, on purge le circuit et on vérifie que le manomètre est retombé. La consignation s\'applique à l\'énergie pneumatique comme à l\'énergie électrique, avec un verrouillage et une étiquette." },
+      { type: "h2", text: "Conduite à tenir en cas d\'accident" },
+      { type: "p", text: "En cas de projection dans l\'œil, on rince abondamment à l\'eau claire et on demande un avis médical. Pour une blessure causée par un jet d\'air sur la peau, même si la plaie paraît minime, on ne minimise pas : l\'air peut se loger sous la peau et justifie une consultation rapide. Une douleur thoracique, une gêne respiratoire ou un gonflement du cou impose d\'appeler les secours." },
+      { type: "p", text: "Pour un coup de flexible, le Sauveteur Secouriste du Travail applique la conduite habituelle : protéger, examiner la victime, alerter, puis secourir. Après l\'événement, analysez les causes : flexible usé, raccord inadapté, usage détourné. Ajoutez la situation au DUERP et corrigez le poste." },
+      { type: "p", text: "Référence officielle : Code du travail, articles L.4121-1 et L.4121-2 (obligations générales de prévention), articles R4121-1 et suivants (évaluation des risques) ; arrêté du 15 mars 2000 relatif à l\'exploitation des équipements sous pression." },
+      { type: "cta", text: "Pour sensibiliser vos équipes aux risques de leurs postes,", label: "prenez contact via notre page dédiée", href: "/contact" },
     ],
   },
 };
