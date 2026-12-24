@@ -267,6 +267,7 @@ export const articleSlugs = [
   "verification-thermometres-sondes-restauration-haccp-controle-temperature",
   "verglas-neige-gel-acces-entreprise-prevention-chutes-salage-deneigement",
   "air-comprime-compresseurs-risques-projection-pression-prevention-employeur",
+  "pictogrammes-danger-clp-etiquetage-produits-chimiques-lire-comprendre-employeur",
 ] as const;
 
 /**
@@ -10648,6 +10649,32 @@ export const articles: Record<string, Article> = {
       { type: "p", text: "Pour un coup de flexible, le Sauveteur Secouriste du Travail applique la conduite habituelle : protéger, examiner la victime, alerter, puis secourir. Après l\'événement, analysez les causes : flexible usé, raccord inadapté, usage détourné. Ajoutez la situation au DUERP et corrigez le poste." },
       { type: "p", text: "Référence officielle : Code du travail, articles L.4121-1 et L.4121-2 (obligations générales de prévention), articles R4121-1 et suivants (évaluation des risques) ; arrêté du 15 mars 2000 relatif à l\'exploitation des équipements sous pression." },
       { type: "cta", text: "Pour sensibiliser vos équipes aux risques de leurs postes,", label: "prenez contact via notre page dédiée", href: "/contact" },
+    ],
+  },
+  "pictogrammes-danger-clp-etiquetage-produits-chimiques-lire-comprendre-employeur": {
+    title: "Pictogrammes de danger CLP : lire l\'étiquette d\'un produit chimique au travail",
+    excerpt: "Losange rouge, mention d\'avertissement, phrases H et P : l\'étiquette CLP résume les dangers d\'un produit. Repères pour la lire, la faire comprendre aux équipes et la maintenir sur les flacons.",
+    publishedAt: "2026-12-24",
+    category: "Prévention",
+    readingTime: 5,
+    image: "/images/articles/pictogrammes-danger-clp-etiquetage-produits-chimiques-lire-comprendre-employeur.jpg",
+    content: [
+      { type: "p", text: "Un salarié attrape un flacon, lit le nom du produit et l\'utilise comme d\'habitude. L\'étiquette porte pourtant l\'essentiel de ce qu\'il faut savoir avant le premier geste. Savoir la lire prend quelques minutes de formation et évite de nombreux incidents : projections, brûlures, mélanges dangereux, inhalation." },
+      { type: "h2", text: "Ce que contient une étiquette CLP" },
+      { type: "p", text: "Le règlement (CE) n° 1272/2008, dit règlement CLP, harmonise l\'étiquetage des substances et des mélanges dangereux dans l\'Union européenne. Une étiquette conforme comporte l\'identité du produit, les coordonnées du fournisseur, un ou plusieurs pictogrammes, une mention d\'avertissement, des mentions de danger et des conseils de prudence." },
+      { type: "p", text: "La mention d\'avertissement n\'a que deux valeurs : Danger pour les cas les plus graves, Attention pour les autres. Les mentions de danger, codées H, décrivent la nature du risque. Les conseils de prudence, codés P, indiquent comment se protéger, stocker ou réagir en cas de contact." },
+      { type: "h2", text: "Les neuf pictogrammes à reconnaître" },
+      { type: "p", text: "Chaque pictogramme est un losange à bord rouge sur fond blanc. Le symbole noir à l\'intérieur désigne le type de danger. Les équipes n\'ont pas besoin de connaître les codes : elles doivent associer chaque symbole à une conséquence concrète." },
+      { type: "ul", items: ["bombe qui explose : produit explosif ;", "flamme : inflammable, auto-échauffant ou dégageant des gaz inflammables ;", "flamme sur un cercle : comburant, qui favorise ou aggrave un incendie ;", "bouteille de gaz : gaz sous pression, risque d\'explosion ou de brûlure par le froid ;", "corrosion : brûlures de la peau, lésions graves des yeux, attaque des métaux ;", "tête de mort : toxicité aiguë, potentiellement mortelle ;", "point d\'exclamation : irritant, sensibilisant cutané ou toxique à effet moindre ;", "buste avec étoile : effets graves à long terme (cancérogène, mutagène, toxique pour la reproduction, respiratoire) ;", "poisson et arbre : danger pour le milieu aquatique."] },
+      { type: "h2", text: "Passer de l\'étiquette au geste" },
+      { type: "p", text: "Un pictogramme de corrosion appelle des gants adaptés et une protection des yeux. Une flamme interdit toute source de chaleur ou d\'étincelle à proximité. Le buste avec étoile est le plus trompeur : aucun effet immédiat n\'est visible, et le danger vient de l\'exposition répétée. Pour choisir les protections précises, l\'étiquette ne suffit pas, il faut consulter la fiche de données de sécurité." },
+      { type: "h3", text: "Les flacons transvasés et les produits sans étiquette" },
+      { type: "p", text: "Le transvasement dans un pulvérisateur, un seau ou une bouteille de récupération est la source d\'erreur la plus fréquente. Le contenant secondaire doit porter au minimum le nom du produit et les pictogrammes du récipient d\'origine. Une bouteille d\'eau réutilisée pour un produit d\'entretien, sans étiquette, est à proscrire : le risque d\'ingestion est réel." },
+      { type: "h2", text: "Faire vivre l\'étiquetage dans l\'entreprise" },
+      { type: "p", text: "Prévoyez un contrôle simple lors des rondes ou des visites de sécurité : étiquettes lisibles, décollées ou effacées, contenants secondaires identifiés. Remplacez les étiquettes abîmées avant d\'utiliser le produit. Lors de l\'accueil d\'un nouvel arrivant, passez en revue les pictogrammes des produits de son poste, avec un flacon réel en main." },
+      { type: "p", text: "Intégrez ces points au DUERP : liste des produits par poste, dangers associés, mesures de prévention. L\'employeur est tenu d\'évaluer les risques et d\'informer les salariés, selon les principes de l\'article L.4121-1 du Code du travail. Un salarié qui lit l\'étiquette avant d\'ouvrir le bidon applique déjà la moitié de la prévention." },
+      { type: "p", text: "Référence officielle : règlement (CE) n° 1272/2008 (CLP) relatif à la classification, à l\'étiquetage et à l\'emballage des substances et des mélanges ; Code du travail, articles L.4121-1 et L.4121-2." },
+      { type: "cta", text: "Pour former vos équipes sur ce sujet,", label: "prenez contact via notre page dédiée", href: "/contact" },
     ],
   },
 };
